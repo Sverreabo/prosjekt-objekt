@@ -1,0 +1,1848 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:PUBLISH
+PRODID:-//PYVOBJECT//NONSGML Version 1//EN
+X-WR-CALDESC:sverre26vaar's spring 2026 schedule for lectures
+X-WR-CALNAME:2026/spring/sverre26vaar
+BEGIN:VEVENT
+UID:lecture-441111-20260106@ntnu.1024.no
+DTSTART:20260106T131500Z
+DTEND:20260106T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260113@ntnu.1024.no
+DTSTART:20260113T131500Z
+DTEND:20260113T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260120@ntnu.1024.no
+DTSTART:20260120T131500Z
+DTEND:20260120T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260127@ntnu.1024.no
+DTSTART:20260127T131500Z
+DTEND:20260127T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260203@ntnu.1024.no
+DTSTART:20260203T131500Z
+DTEND:20260203T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260210@ntnu.1024.no
+DTSTART:20260210T131500Z
+DTEND:20260210T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260217@ntnu.1024.no
+DTSTART:20260217T131500Z
+DTEND:20260217T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260224@ntnu.1024.no
+DTSTART:20260224T131500Z
+DTEND:20260224T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260303@ntnu.1024.no
+DTSTART:20260303T131500Z
+DTEND:20260303T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260310@ntnu.1024.no
+DTSTART:20260310T131500Z
+DTEND:20260310T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260317@ntnu.1024.no
+DTSTART:20260317T131500Z
+DTEND:20260317T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260324@ntnu.1024.no
+DTSTART:20260324T131500Z
+DTEND:20260324T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260407@ntnu.1024.no
+DTSTART:20260407T121500Z
+DTEND:20260407T140000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260414@ntnu.1024.no
+DTSTART:20260414T121500Z
+DTEND:20260414T140000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260421@ntnu.1024.no
+DTSTART:20260421T121500Z
+DTEND:20260421T140000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441111-20260428@ntnu.1024.no
+DTSTART:20260428T121500Z
+DTEND:20260428T140000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nForelesning 1\n\n
+  - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nForelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260109@ntnu.1024.no
+DTSTART:20260109T131500Z
+DTEND:20260109T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260116@ntnu.1024.no
+DTSTART:20260116T131500Z
+DTEND:20260116T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260123@ntnu.1024.no
+DTSTART:20260123T131500Z
+DTEND:20260123T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260130@ntnu.1024.no
+DTSTART:20260130T131500Z
+DTEND:20260130T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260206@ntnu.1024.no
+DTSTART:20260206T131500Z
+DTEND:20260206T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260213@ntnu.1024.no
+DTSTART:20260213T131500Z
+DTEND:20260213T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260220@ntnu.1024.no
+DTSTART:20260220T131500Z
+DTEND:20260220T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260227@ntnu.1024.no
+DTSTART:20260227T131500Z
+DTEND:20260227T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260306@ntnu.1024.no
+DTSTART:20260306T131500Z
+DTEND:20260306T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260313@ntnu.1024.no
+DTSTART:20260313T131500Z
+DTEND:20260313T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260320@ntnu.1024.no
+DTSTART:20260320T131500Z
+DTEND:20260320T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260327@ntnu.1024.no
+DTSTART:20260327T131500Z
+DTEND:20260327T150000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260410@ntnu.1024.no
+DTSTART:20260410T121500Z
+DTEND:20260410T140000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260417@ntnu.1024.no
+DTSTART:20260417T121500Z
+DTEND:20260417T140000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441117-20260424@ntnu.1024.no
+DTSTART:20260424T121500Z
+DTEND:20260424T140000Z
+DESCRIPTION:Objektorientert programmering (Formidling)\n\nØvingsforelesnin
+ g 1\n\n - R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4100\nØvingsforelesning 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260107@ntnu.1024.no
+DTSTART:20260107T131500Z
+DTEND:20260107T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260114@ntnu.1024.no
+DTSTART:20260114T131500Z
+DTEND:20260114T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260121@ntnu.1024.no
+DTSTART:20260121T131500Z
+DTEND:20260121T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260128@ntnu.1024.no
+DTSTART:20260128T131500Z
+DTEND:20260128T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260204@ntnu.1024.no
+DTSTART:20260204T131500Z
+DTEND:20260204T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260211@ntnu.1024.no
+DTSTART:20260211T131500Z
+DTEND:20260211T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260218@ntnu.1024.no
+DTSTART:20260218T131500Z
+DTEND:20260218T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260225@ntnu.1024.no
+DTSTART:20260225T131500Z
+DTEND:20260225T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260304@ntnu.1024.no
+DTSTART:20260304T131500Z
+DTEND:20260304T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260311@ntnu.1024.no
+DTSTART:20260311T131500Z
+DTEND:20260311T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260318@ntnu.1024.no
+DTSTART:20260318T131500Z
+DTEND:20260318T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260325@ntnu.1024.no
+DTSTART:20260325T131500Z
+DTEND:20260325T151500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260408@ntnu.1024.no
+DTSTART:20260408T121500Z
+DTEND:20260408T141500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260415@ntnu.1024.no
+DTSTART:20260415T121500Z
+DTEND:20260415T141500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260422@ntnu.1024.no
+DTSTART:20260422T121500Z
+DTEND:20260422T141500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441179-20260429@ntnu.1024.no
+DTSTART:20260429T121500Z
+DTEND:20260429T141500Z
+DESCRIPTION:Menneske–maskin-interaksjon (Formidling)\n\nForelesning\n\n -
+  R1\, https://ntnu.1024.no/r/2575
+DTSTAMP:20260308T123101
+LOCATION:R1
+SUMMARY:TDT4180\nForelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260106@ntnu.1024.no
+DTSTART:20260106T091500Z
+DTEND:20260106T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260113@ntnu.1024.no
+DTSTART:20260113T091500Z
+DTEND:20260113T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260120@ntnu.1024.no
+DTSTART:20260120T091500Z
+DTEND:20260120T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260127@ntnu.1024.no
+DTSTART:20260127T091500Z
+DTEND:20260127T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260203@ntnu.1024.no
+DTSTART:20260203T091500Z
+DTEND:20260203T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260210@ntnu.1024.no
+DTSTART:20260210T091500Z
+DTEND:20260210T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260217@ntnu.1024.no
+DTSTART:20260217T091500Z
+DTEND:20260217T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260224@ntnu.1024.no
+DTSTART:20260224T091500Z
+DTEND:20260224T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260303@ntnu.1024.no
+DTSTART:20260303T091500Z
+DTEND:20260303T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260310@ntnu.1024.no
+DTSTART:20260310T091500Z
+DTEND:20260310T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260317@ntnu.1024.no
+DTSTART:20260317T091500Z
+DTEND:20260317T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260324@ntnu.1024.no
+DTSTART:20260324T091500Z
+DTEND:20260324T110000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260407@ntnu.1024.no
+DTSTART:20260407T081500Z
+DTEND:20260407T100000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260414@ntnu.1024.no
+DTSTART:20260414T081500Z
+DTEND:20260414T100000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260421@ntnu.1024.no
+DTSTART:20260421T081500Z
+DTEND:20260421T100000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441891-20260428@ntnu.1024.no
+DTSTART:20260428T081500Z
+DTEND:20260428T100000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTeoritime klynge C\n\n - S3\, 
+ https://ntnu.1024.no/r/2600
+DTSTAMP:20260308T123101
+LOCATION:S3
+SUMMARY:TMA4422\nTeoritime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260107@ntnu.1024.no
+DTSTART:20260107T111500Z
+DTEND:20260107T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260114@ntnu.1024.no
+DTSTART:20260114T111500Z
+DTEND:20260114T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260121@ntnu.1024.no
+DTSTART:20260121T111500Z
+DTEND:20260121T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260128@ntnu.1024.no
+DTSTART:20260128T111500Z
+DTEND:20260128T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260204@ntnu.1024.no
+DTSTART:20260204T111500Z
+DTEND:20260204T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260211@ntnu.1024.no
+DTSTART:20260211T111500Z
+DTEND:20260211T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260218@ntnu.1024.no
+DTSTART:20260218T111500Z
+DTEND:20260218T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260225@ntnu.1024.no
+DTSTART:20260225T111500Z
+DTEND:20260225T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260304@ntnu.1024.no
+DTSTART:20260304T111500Z
+DTEND:20260304T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260311@ntnu.1024.no
+DTSTART:20260311T111500Z
+DTEND:20260311T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260318@ntnu.1024.no
+DTSTART:20260318T111500Z
+DTEND:20260318T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260325@ntnu.1024.no
+DTSTART:20260325T111500Z
+DTEND:20260325T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260408@ntnu.1024.no
+DTSTART:20260408T101500Z
+DTEND:20260408T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260415@ntnu.1024.no
+DTSTART:20260415T101500Z
+DTEND:20260415T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260422@ntnu.1024.no
+DTSTART:20260422T101500Z
+DTEND:20260422T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441893-20260429@ntnu.1024.no
+DTSTART:20260429T101500Z
+DTEND:20260429T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260108@ntnu.1024.no
+DTSTART:20260108T071500Z
+DTEND:20260108T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260115@ntnu.1024.no
+DTSTART:20260115T071500Z
+DTEND:20260115T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260122@ntnu.1024.no
+DTSTART:20260122T071500Z
+DTEND:20260122T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260129@ntnu.1024.no
+DTSTART:20260129T071500Z
+DTEND:20260129T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260205@ntnu.1024.no
+DTSTART:20260205T071500Z
+DTEND:20260205T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260212@ntnu.1024.no
+DTSTART:20260212T071500Z
+DTEND:20260212T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260219@ntnu.1024.no
+DTSTART:20260219T071500Z
+DTEND:20260219T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260226@ntnu.1024.no
+DTSTART:20260226T071500Z
+DTEND:20260226T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260305@ntnu.1024.no
+DTSTART:20260305T071500Z
+DTEND:20260305T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260312@ntnu.1024.no
+DTSTART:20260312T071500Z
+DTEND:20260312T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260319@ntnu.1024.no
+DTSTART:20260319T071500Z
+DTEND:20260319T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260326@ntnu.1024.no
+DTSTART:20260326T071500Z
+DTEND:20260326T090000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260409@ntnu.1024.no
+DTSTART:20260409T061500Z
+DTEND:20260409T080000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260416@ntnu.1024.no
+DTSTART:20260416T061500Z
+DTEND:20260416T080000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260423@ntnu.1024.no
+DTSTART:20260423T061500Z
+DTEND:20260423T080000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441894-20260430@ntnu.1024.no
+DTSTART:20260430T061500Z
+DTEND:20260430T080000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Formidling)\n\nTematime klynge C\n\n - S2\, h
+ ttps://ntnu.1024.no/r/2398
+DTSTAMP:20260308T123101
+LOCATION:S2
+SUMMARY:TMA4422\nTematime klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260108@ntnu.1024.no
+DTSTART:20260108T111500Z
+DTEND:20260108T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260115@ntnu.1024.no
+DTSTART:20260115T111500Z
+DTEND:20260115T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260122@ntnu.1024.no
+DTSTART:20260122T111500Z
+DTEND:20260122T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260129@ntnu.1024.no
+DTSTART:20260129T111500Z
+DTEND:20260129T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260205@ntnu.1024.no
+DTSTART:20260205T111500Z
+DTEND:20260205T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260212@ntnu.1024.no
+DTSTART:20260212T111500Z
+DTEND:20260212T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260219@ntnu.1024.no
+DTSTART:20260219T111500Z
+DTEND:20260219T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260226@ntnu.1024.no
+DTSTART:20260226T111500Z
+DTEND:20260226T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260305@ntnu.1024.no
+DTSTART:20260305T111500Z
+DTEND:20260305T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260312@ntnu.1024.no
+DTSTART:20260312T111500Z
+DTEND:20260312T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260319@ntnu.1024.no
+DTSTART:20260319T111500Z
+DTEND:20260319T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260326@ntnu.1024.no
+DTSTART:20260326T111500Z
+DTEND:20260326T130000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260409@ntnu.1024.no
+DTSTART:20260409T101500Z
+DTEND:20260409T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260416@ntnu.1024.no
+DTSTART:20260416T101500Z
+DTEND:20260416T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260423@ntnu.1024.no
+DTSTART:20260423T101500Z
+DTEND:20260423T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-441895-20260430@ntnu.1024.no
+DTSTART:20260430T101500Z
+DTEND:20260430T120000Z
+DESCRIPTION:Matematikk 3C: Lineær algebra\, differensialligninger\, funksj
+ onsapproksimasjon og rekker (Dialog- og samarbeidsbasert undervisning)\n\n
+ Mattelab klynge C\n\n - S6\, https://ntnu.1024.no/r/2366
+DTSTAMP:20260308T123101
+LOCATION:S6
+SUMMARY:TMA4422\nMattelab klynge C
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260105@ntnu.1024.no
+DTSTART:20260105T071500Z
+DTEND:20260105T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260112@ntnu.1024.no
+DTSTART:20260112T071500Z
+DTEND:20260112T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260119@ntnu.1024.no
+DTSTART:20260119T071500Z
+DTEND:20260119T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260126@ntnu.1024.no
+DTSTART:20260126T071500Z
+DTEND:20260126T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260202@ntnu.1024.no
+DTSTART:20260202T071500Z
+DTEND:20260202T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260209@ntnu.1024.no
+DTSTART:20260209T071500Z
+DTEND:20260209T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260216@ntnu.1024.no
+DTSTART:20260216T071500Z
+DTEND:20260216T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260223@ntnu.1024.no
+DTSTART:20260223T071500Z
+DTEND:20260223T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260302@ntnu.1024.no
+DTSTART:20260302T071500Z
+DTEND:20260302T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260309@ntnu.1024.no
+DTSTART:20260309T071500Z
+DTEND:20260309T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260316@ntnu.1024.no
+DTSTART:20260316T071500Z
+DTEND:20260316T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260323@ntnu.1024.no
+DTSTART:20260323T071500Z
+DTEND:20260323T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260413@ntnu.1024.no
+DTSTART:20260413T061500Z
+DTEND:20260413T090000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442374-20260420@ntnu.1024.no
+DTSTART:20260420T061500Z
+DTEND:20260420T090000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 1\n\n - KJL4\, https://ntnu.1024.no/r/2
+ 368\n - VE20\, https://ntnu.1024.no/r/2478\n - VE24\, https://ntnu.1024.no
+ /r/3459\n - 326\, https://ntnu.1024.no/r/3460\n - R23\, https://ntnu.1024.
+ no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:KJL4\, VE20\, VE24\, 326\, R23
+SUMMARY:TTT4203\nERT-økt 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260112@ntnu.1024.no
+DTSTART:20260112T101500Z
+DTEND:20260112T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260119@ntnu.1024.no
+DTSTART:20260119T101500Z
+DTEND:20260119T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260126@ntnu.1024.no
+DTSTART:20260126T101500Z
+DTEND:20260126T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260202@ntnu.1024.no
+DTSTART:20260202T101500Z
+DTEND:20260202T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260209@ntnu.1024.no
+DTSTART:20260209T101500Z
+DTEND:20260209T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260216@ntnu.1024.no
+DTSTART:20260216T101500Z
+DTEND:20260216T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260223@ntnu.1024.no
+DTSTART:20260223T101500Z
+DTEND:20260223T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260302@ntnu.1024.no
+DTSTART:20260302T101500Z
+DTEND:20260302T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260309@ntnu.1024.no
+DTSTART:20260309T101500Z
+DTEND:20260309T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260316@ntnu.1024.no
+DTSTART:20260316T101500Z
+DTEND:20260316T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260323@ntnu.1024.no
+DTSTART:20260323T101500Z
+DTEND:20260323T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260413@ntnu.1024.no
+DTSTART:20260413T091500Z
+DTEND:20260413T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442375-20260420@ntnu.1024.no
+DTSTART:20260420T091500Z
+DTEND:20260420T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 1\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nAuditoriesamling 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442376-20260105@ntnu.1024.no
+DTSTART:20260105T101500Z
+DTEND:20260105T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nIntr
+ oduksjonsforelesning\n\n - F1\, https://ntnu.1024.no/r/2670
+DTSTAMP:20260308T123101
+LOCATION:F1
+SUMMARY:TTT4203\nIntroduksjonsforelesning
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260130@ntnu.1024.no
+DTSTART:20260130T071500Z
+DTEND:20260130T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260206@ntnu.1024.no
+DTSTART:20260206T071500Z
+DTEND:20260206T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260213@ntnu.1024.no
+DTSTART:20260213T071500Z
+DTEND:20260213T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260220@ntnu.1024.no
+DTSTART:20260220T071500Z
+DTEND:20260220T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260227@ntnu.1024.no
+DTSTART:20260227T071500Z
+DTEND:20260227T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260306@ntnu.1024.no
+DTSTART:20260306T071500Z
+DTEND:20260306T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260313@ntnu.1024.no
+DTSTART:20260313T071500Z
+DTEND:20260313T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260320@ntnu.1024.no
+DTSTART:20260320T071500Z
+DTEND:20260320T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260327@ntnu.1024.no
+DTSTART:20260327T071500Z
+DTEND:20260327T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260410@ntnu.1024.no
+DTSTART:20260410T061500Z
+DTEND:20260410T090000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260417@ntnu.1024.no
+DTSTART:20260417T061500Z
+DTEND:20260417T090000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442377-20260424@ntnu.1024.no
+DTSTART:20260424T061500Z
+DTEND:20260424T090000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - Lise\, http
+ s://ntnu.1024.no/r/3332\n - R23\, https://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, Lise\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442378-20260109@ntnu.1024.no
+DTSTART:20260109T071500Z
+DTEND:20260109T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - R23\, https
+ ://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442378-20260116@ntnu.1024.no
+DTSTART:20260116T071500Z
+DTEND:20260116T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - R23\, https
+ ://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442378-20260123@ntnu.1024.no
+DTSTART:20260123T071500Z
+DTEND:20260123T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Dialog- og samarbei
+ dsbasert undervisning)\n\nERT-økt 2\n\n - S21\, https://ntnu.1024.no/r/23
+ 59\n - H3 421 Rall\, https://ntnu.1024.no/r/2906\n - H3 411 Rill\, https:/
+ /ntnu.1024.no/r/2907\n - R22\, https://ntnu.1024.no/r/3014\n - R23\, https
+ ://ntnu.1024.no/r/3496
+DTSTAMP:20260308T123101
+LOCATION:S21\, H3 421 Rall\, H3 411 Rill\, R22\, R23
+SUMMARY:TTT4203\nERT-økt 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260109@ntnu.1024.no
+DTSTART:20260109T101500Z
+DTEND:20260109T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260116@ntnu.1024.no
+DTSTART:20260116T101500Z
+DTEND:20260116T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260123@ntnu.1024.no
+DTSTART:20260123T101500Z
+DTEND:20260123T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260130@ntnu.1024.no
+DTSTART:20260130T101500Z
+DTEND:20260130T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260206@ntnu.1024.no
+DTSTART:20260206T101500Z
+DTEND:20260206T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260213@ntnu.1024.no
+DTSTART:20260213T101500Z
+DTEND:20260213T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260220@ntnu.1024.no
+DTSTART:20260220T101500Z
+DTEND:20260220T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260227@ntnu.1024.no
+DTSTART:20260227T101500Z
+DTEND:20260227T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260306@ntnu.1024.no
+DTSTART:20260306T101500Z
+DTEND:20260306T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260313@ntnu.1024.no
+DTSTART:20260313T101500Z
+DTEND:20260313T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260320@ntnu.1024.no
+DTSTART:20260320T101500Z
+DTEND:20260320T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260327@ntnu.1024.no
+DTSTART:20260327T101500Z
+DTEND:20260327T110000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260410@ntnu.1024.no
+DTSTART:20260410T091500Z
+DTEND:20260410T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260417@ntnu.1024.no
+DTSTART:20260417T091500Z
+DTEND:20260417T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+BEGIN:VEVENT
+UID:lecture-442379-20260424@ntnu.1024.no
+DTSTART:20260424T091500Z
+DTEND:20260424T100000Z
+DESCRIPTION:Innføring i analog og digital elektronikk (Formidling)\n\nAudi
+ toriesamling 2\n\n - R7\, https://ntnu.1024.no/r/2599
+DTSTAMP:20260308T123101
+LOCATION:R7
+SUMMARY:TTT4203\nAuditoriesamling 2
+END:VEVENT
+END:VCALENDAR

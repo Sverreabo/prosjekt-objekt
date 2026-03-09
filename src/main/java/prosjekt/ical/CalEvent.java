@@ -1,0 +1,46 @@
+package prosjekt.ical;
+
+import java.util.Map;
+import java.time.ZonedDateTime;
+import java.util.HashMap;
+
+public class CalEvent implements Comparable<CalEvent> {
+
+    private String summary = "Unnamed Event";
+    private ZonedDateTime startTime;
+    private ZonedDateTime endTime;
+
+    private Map<String, String> properties = new HashMap<>();
+
+    public void addProperty(String key, String value) {
+        if (key == null || value == null) {
+            throw new IllegalArgumentException();
+        }
+
+        if (key.equals("DTSTART")) {
+            this.startTime = DateHandler.fromISO(value);
+        } else if (key.equals("DTEND")) {
+            this.endTime = DateHandler.fromISO(value);
+        } else if (key.equals("SUMMARY")) {
+            this.summary = value.replace("\\n", " ");
+        }
+
+        properties.put(key, value);
+    }
+
+    public String get(String key) {
+        return properties.get(key);
+    }
+
+	@Override
+	public String toString() {
+		return DateHandler.toLocalString(this.startTime) + " : " + this.summary;
+	}
+
+	@Override
+	public int compareTo(CalEvent event) {
+		return this.startTime.compareTo(event.startTime);
+	}
+    
+    
+}

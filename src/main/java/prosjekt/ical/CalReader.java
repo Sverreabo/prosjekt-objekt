@@ -1,0 +1,81 @@
+package prosjekt.ical;
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.Scanner;
+
+public class CalReader {
+
+    private static ArrayList<String> _parseFile(String filename) throws FileNotFoundException {
+        // Leser filen inn i en liste
+        
+        Scanner scanner = new Scanner(new File(filename));
+
+        ArrayList<String> lines = new ArrayList<>();
+        while (scanner.hasNextLine()) {
+            String line = scanner.nextLine();
+
+            // Hvis en linje starter med en tab eller space skal den settes
+            //  sammen med forrige linje
+            char firstChar = line.charAt(0);
+            if (firstChar == '\t' || firstChar == ' ') {
+                String lastLine = lines.removeLast();
+                line = lastLine + line.substring(1);
+            }
+
+            lines.add(line);
+        }
+        
+        scanner.close();
+
+        return lines;
+    }
+
+    public static Calendar readFile(String filename) throws FileNotFoundException {
+        if (filename == null) throw new IllegalArgumentException();
+
+        ArrayList<String> lines = _parseFile(filename);
+        Iterator<String> iterator = lines.iterator();
+        
+        Calendar calendar = new Calendar();
+
+        // ICAL-filen inneholder metadata som tilhører selve kalenderen.
+        // Dette vil vi lagre til senere slik at vi kan gi ut den samme metadataen.
+        StringBuilder metaData = new StringBuilder();
+
+        while (iterator.hasNext()) {
+            String line = iterator.next();
+            metaData.append(line);
+
+            if (line.equals("BEGIN:VEVENT")) {
+                break; // Vi er ferdige med å lese metadata
+            }
+        }
+
+        // Leser inn events
+        CalEvent event = new CalEvent();
+
+        while (iterator.hasNext()) {
+            String line = iterator.next();
+
+            if (line.equals("BEGIN:VEVENT")) {
+                event = new CalEvent();
+
+            } else if (line.equals("END:VEVENT")) {
+                if (event == null) {
+                    throw new IllegalStateException();
+                }
+                calendar.addEvent(event);
+                event = null;
+
+            } else if (event != null) {
+                String[] keyValue = line.split(":", 2);
+                event.addProperty(keyValue[0], keyValue[1]);
+            }
+        }
+
+        return calendar;
+    }
+}
