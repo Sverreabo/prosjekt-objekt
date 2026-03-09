@@ -1,3 +1,5 @@
+# Mitt prosjekt: Icalendar-leser
+
 # Skjelettprosjekt for TDT4100 prosjekt V2026
 
 Dette repoet er et skjelettprosjekt for TDT4100 prosjektet våren 2026.
