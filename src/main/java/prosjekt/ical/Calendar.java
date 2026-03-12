@@ -29,6 +29,10 @@ public class Calendar implements Iterable<CalEvent> {
 		return events.iterator();
 	}
 
+	public CalEvent get(int n) {
+		return this.events.get(n);
+	}
+
 	public void sort() {
 		Collections.sort(events);
 	}
