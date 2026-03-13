@@ -1,4 +1,4 @@
-package prosjekt.ical;
+package prosjekt.ical.filehandling;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -6,9 +6,12 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.Scanner;
 
+import prosjekt.ical.CalEvent;
+import prosjekt.ical.Calendar;
+
 public class CalReader {
 
-    private static ArrayList<String> _parseFile(String filename) throws FileNotFoundException {
+    private static ArrayList<String> _fileLines(String filename) throws FileNotFoundException {
         // Leser filen inn i en liste
         
         Scanner scanner = new Scanner(new File(filename));
@@ -33,10 +36,10 @@ public class CalReader {
         return lines;
     }
 
-    public static Calendar readFile(String filename) throws FileNotFoundException {
+    public static Calendar readFile(String filename) throws FileNotFoundException, FileParsingException {
         if (filename == null) throw new IllegalArgumentException();
 
-        ArrayList<String> lines = _parseFile(filename);
+        ArrayList<String> lines = _fileLines(filename);
         Iterator<String> iterator = lines.iterator();
         
         Calendar calendar = new Calendar();
@@ -54,6 +57,8 @@ public class CalReader {
             }
         }
 
+        calendar.setMetaData(metaData.toString());
+
         // Leser inn events
         CalEvent event = new CalEvent();
 
@@ -61,6 +66,7 @@ public class CalReader {
             String line = iterator.next();
 
             if (line.equals("BEGIN:VEVENT")) {
+                if (event != null) throw new FileParsingException("Forrige event ikke avsluttet!");
                 event = new CalEvent();
 
             } else if (line.equals("END:VEVENT")) {

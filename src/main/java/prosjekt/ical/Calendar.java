@@ -9,6 +9,7 @@ import java.util.List;
 public class Calendar implements Iterable<CalEvent> {
     
     private List<CalEvent> events = new ArrayList<>();
+	private String metaData;
 
     public Calendar() {
 
@@ -18,6 +19,12 @@ public class Calendar implements Iterable<CalEvent> {
         if (event == null) throw new IllegalArgumentException();
         this.events.add(event);
     }
+
+	public void setMetaData(String metaData) {
+		if (metaData == null) throw new IllegalArgumentException();
+
+		this.metaData = metaData;
+	}
 
 	@Override
 	public String toString() {
