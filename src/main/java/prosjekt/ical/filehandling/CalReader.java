@@ -20,6 +20,8 @@ public class CalReader {
         while (scanner.hasNextLine()) {
             String line = scanner.nextLine();
 
+            if (line.length() == 0) continue; // Ignorer tomme linjer
+
             // Hvis en linje starter med en tab eller space skal den settes
             //  sammen med forrige linje
             char firstChar = line.charAt(0);

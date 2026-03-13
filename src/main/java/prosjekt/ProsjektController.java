@@ -3,6 +3,7 @@ package prosjekt;
 import javafx.fxml.FXML;
 import javafx.scene.Node;
 import javafx.scene.control.Button;
+import javafx.scene.control.ChoiceBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.control.SelectionMode;
@@ -28,6 +29,9 @@ public class ProsjektController extends AbstractController {
     private VBox detailsVBox;
 
     @FXML
+    private ChoiceBox<String> SortingChoiceBox;
+
+    @FXML
     private Button 
         generalSaveChangesButton,
         generalDeleteButton,
@@ -51,16 +55,18 @@ public class ProsjektController extends AbstractController {
             }
         );
 
+        // Initialiser valg av sortering
+        SortingChoiceBox.getItems().addAll("Tidspunkt", "Alfabetisk");
+        SortingChoiceBox.setValue("Tidspunkt");
+
+        SortingChoiceBox.setOnAction(event -> {
+            this.handleSortingChanged();
+        });
+        
+
         // Last inn kalender
-        try {
-            this.loadFromFile("example.ics");
-        } catch (FileNotFoundException e) {
-            // TODO Auto-generated catch block
-            e.printStackTrace();
-        } catch (FileParsingException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
+        this.loadFromFile("example.ics");
+        
     }
 
     @FXML
@@ -79,14 +85,24 @@ public class ProsjektController extends AbstractController {
         System.out.println("TODO");
     }
 
-    private void loadFromFile(String filename) throws FileNotFoundException, FileParsingException {
+    private void loadFromFile(String filename) {
         if (filename == null) throw new IllegalArgumentException();
 
-        this.setWindowTitle(filename);
+        
+        try {
+            calendar = CalReader.readFile(filename);
+            this.setWindowTitle(filename);
 
-        calendar = CalReader.readFile(filename);
-        calendar.sort();
-        this.renderCalendarListView();
+            calendar.sort();
+            this.renderCalendarListView();
+
+        } catch (FileNotFoundException e) {
+            FXUtility.alertBox("Fil ikke funnet", "Fant ikke filen '" + filename + "'.");
+
+        } catch (FileParsingException e) {
+            FXUtility.alertBox("Feil under lesing av fil", 
+                "Følgende feil ved lesing av '" + filename + "':\n" + e.getMessage());
+        }
         
     }
 
@@ -152,5 +168,9 @@ public class ProsjektController extends AbstractController {
 
         detailsSaveChangesButton.setDisable(false);
 
+    }
+
+    private void handleSortingChanged() {
+        System.out.println("TODO");
     }
 }
