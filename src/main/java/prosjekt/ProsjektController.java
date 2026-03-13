@@ -12,8 +12,9 @@ import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.VBox;
 import prosjekt.ical.CalEvent;
-import prosjekt.ical.CalReader;
 import prosjekt.ical.Calendar;
+import prosjekt.ical.filehandling.CalReader;
+import prosjekt.ical.filehandling.FileParsingException;
 
 import java.io.FileNotFoundException;
 
@@ -27,7 +28,10 @@ public class ProsjektController extends AbstractController {
     private VBox detailsVBox;
 
     @FXML
-    private Button detailsSaveChangesButton;
+    private Button 
+        generalSaveChangesButton,
+        generalDeleteButton,
+        detailsSaveChangesButton;
 
     private Calendar calendar;
     private CalEvent selectedEvent;
@@ -53,7 +57,21 @@ public class ProsjektController extends AbstractController {
         } catch (FileNotFoundException e) {
             // TODO Auto-generated catch block
             e.printStackTrace();
-        }
+        } catch (FileParsingException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+    }
+
+    @FXML
+    private void handleGeneralSaveChanges() {
+        System.out.println("TODO");
+    }
+
+    @FXML
+    private void handleGeneralDelete() {
+        System.out.println("TOasdDO");
+
     }
 
     @FXML
@@ -61,7 +79,7 @@ public class ProsjektController extends AbstractController {
         System.out.println("TODO");
     }
 
-    private void loadFromFile(String filename) throws FileNotFoundException {
+    private void loadFromFile(String filename) throws FileNotFoundException, FileParsingException {
         if (filename == null) throw new IllegalArgumentException();
 
         this.setWindowTitle(filename);
@@ -90,6 +108,7 @@ public class ProsjektController extends AbstractController {
 
     private void handleSelectedChanged(int index) {
         
+        generalDeleteButton.setDisable(false);
         detailsSaveChangesButton.setDisable(true);
 
         ObservableList<Node> detailsChildren = detailsVBox.getChildren();
