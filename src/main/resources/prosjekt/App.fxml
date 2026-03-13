@@ -3,6 +3,9 @@
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ButtonBar?>
 <?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
 <?import javafx.scene.control.ScrollPane?>
 <?import javafx.scene.control.Tab?>
 <?import javafx.scene.control.TabPane?>
@@ -14,7 +17,30 @@
    <children>
       <HBox prefHeight="400.0" prefWidth="700.0">
          <children>
-            <ListView fx:id="listview" prefHeight="200.0" prefWidth="400.0" style="-fx-font-family: 'Courier New';" />
+            <VBox prefHeight="400.0" prefWidth="400.0">
+               <children>
+                  <MenuBar>
+                    <menus>
+                      <Menu mnemonicParsing="false" text="File">
+                        <items>
+                          <MenuItem mnemonicParsing="false" text="Close" />
+                        </items>
+                      </Menu>
+                      <Menu mnemonicParsing="false" text="Edit">
+                        <items>
+                          <MenuItem mnemonicParsing="false" text="Delete" />
+                        </items>
+                      </Menu>
+                      <Menu mnemonicParsing="false" text="Help">
+                        <items>
+                          <MenuItem mnemonicParsing="false" text="About" />
+                        </items>
+                      </Menu>
+                    </menus>
+                  </MenuBar>
+                  <ListView fx:id="listView" prefWidth="400.0" style="-fx-font-family: 'Courier New';" />
+               </children>
+            </VBox>
             <AnchorPane prefHeight="200.0" prefWidth="300.0">
                <children>
                   <TabPane prefHeight="400.0" prefWidth="300.0" tabClosingPolicy="UNAVAILABLE">
@@ -39,7 +65,7 @@
                                     </ScrollPane>
                                     <ButtonBar layoutY="324.0" prefHeight="40.0" prefWidth="300.0" style="-fx-padding: 10px;">
                                       <buttons>
-                                        <Button fx:id="detailsSaveChangesButton" disable="true" onAction="#handleDetailsSaveChanges" mnemonicParsing="false" text="Lagre endringer" />
+                                        <Button fx:id="detailsSaveChangesButton" disable="true" mnemonicParsing="false" onAction="#handleDetailsSaveChanges" text="Lagre endringer" />
                                       </buttons>
                                     </ButtonBar>
                                  </children>

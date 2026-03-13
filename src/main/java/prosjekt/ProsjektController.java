@@ -6,7 +6,6 @@ import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.control.TextField;
-import javafx.scene.layout.FlowPane;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
@@ -18,11 +17,10 @@ import prosjekt.ical.Calendar;
 import java.io.FileNotFoundException;
 
 import javafx.collections.ObservableList;
-import javafx.event.ActionEvent;
 
-public class ProsjektController {
+public class ProsjektController extends AbstractController {
     @FXML
-    private ListView<String> listview;
+    private ListView<String> listView;
 
     @FXML
     private VBox detailsVBox;
@@ -35,29 +33,57 @@ public class ProsjektController {
 
     @FXML
     private void initialize() {
+        
+    }
+
+    @Override
+    protected void onStageReady() {
         // Legg til listener for valg i listview
-        listview.getSelectionModel().selectedIndexProperty().addListener(
+        listView.getSelectionModel().selectedIndexProperty().addListener(
             (property, name, index) -> {
                 this.handleSelectedChanged(index.intValue());
             }
         );
 
+        // Last inn kalender
         try {
-			calendar = CalReader.readFile("example.ics");
-            calendar.sort();
-            for (CalEvent event : calendar) {
-                listview.getItems().add(event.toString());
-            }
-
-		} catch (FileNotFoundException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
+            this.loadFromFile("example.ics");
+        } catch (FileNotFoundException e) {
+            // TODO Auto-generated catch block
+            e.printStackTrace();
+        }
     }
 
     @FXML
     private void handleDetailsSaveChanges() {
         System.out.println("TODO");
+    }
+
+    private void loadFromFile(String filename) throws FileNotFoundException {
+        if (filename == null) throw new IllegalArgumentException();
+
+        this.setWindowTitle(filename);
+
+        calendar = CalReader.readFile(filename);
+        calendar.sort();
+        this.renderCalendarListView();
+        
+    }
+
+    private void renderCalendarListView() {
+        // Tegner hele listview på nytt
+        ObservableList<String> list = listView.getItems();
+        list.clear();
+
+        for (CalEvent event : calendar) {
+            list.add(event.toString());
+        }
+    }
+
+    private void renderCalendarListView(int n) {
+        // Tegner kun indeks n på nytt
+        CalEvent event = calendar.get(n);
+        listView.getItems().set(n, event.toString());
     }
 
     private void handleSelectedChanged(int index) {
