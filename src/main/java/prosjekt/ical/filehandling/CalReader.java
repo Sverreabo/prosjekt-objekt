@@ -68,12 +68,14 @@ public class CalReader {
             String line = iterator.next();
 
             if (line.equals("BEGIN:VEVENT")) {
-                if (event != null) throw new FileParsingException("Forrige event ikke avsluttet!");
+                if (event != null) {
+                    throw new FileParsingException("Forrige event ikke avsluttet!");
+                }
                 event = new CalEvent();
 
             } else if (line.equals("END:VEVENT")) {
                 if (event == null) {
-                    throw new IllegalStateException();
+                    throw new FileParsingException("Kan ikke avslutte et event som ikke er startet!");
                 }
                 calendar.addEvent(event);
                 event = null;
