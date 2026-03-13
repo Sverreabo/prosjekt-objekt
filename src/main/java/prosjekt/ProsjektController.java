@@ -5,6 +5,7 @@ import javafx.scene.Node;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
+import javafx.scene.control.SelectionMode;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Priority;
@@ -39,9 +40,10 @@ public class ProsjektController extends AbstractController {
     @Override
     protected void onStageReady() {
         // Legg til listener for valg i listview
+        listView.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
         listView.getSelectionModel().selectedIndexProperty().addListener(
-            (property, name, index) -> {
-                this.handleSelectedChanged(index.intValue());
+            (property, prevIndex, newIndex) -> {
+                this.handleSelectedChanged(newIndex.intValue());
             }
         );
 
@@ -94,14 +96,17 @@ public class ProsjektController extends AbstractController {
         detailsChildren.clear();
 
         this.selectedEvent = calendar.get(index);
+
+        Label header = new Label(selectedEvent.getSummary());
+        header.setStyle("-fx-font-family: 'Courier New';");
+        header.setPrefHeight(25.0);
+        detailsChildren.add(header);
         
         this.selectedEvent.getProperties().forEach(
             (key, value) -> {
-                Label label = new Label();
-                TextField textField = new TextField();
+                Label label = new Label(key);
+                TextField textField = new TextField(value);
                 
-                label.setText(key);
-                textField.setText(value);
                 label.setLabelFor(textField);
 
                 textField.textProperty().addListener((prop, prevValue, newValue) -> {

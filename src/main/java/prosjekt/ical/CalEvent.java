@@ -36,6 +36,10 @@ public class CalEvent implements Comparable<CalEvent> {
         return new HashMap<>(this.properties);
     }
 
+    public String getSummary() {
+        return this.summary;
+    }
+
 	@Override
 	public String toString() {
 		return DateHandler.toLocalString(this.startTime) + " : " + this.summary;
