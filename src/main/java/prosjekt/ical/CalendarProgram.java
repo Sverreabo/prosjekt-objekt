@@ -9,7 +9,9 @@ public class CalendarProgram {
     public static void main(String[] args) {
         
 		try {
-			Calendar calendar = CalReader.readFile("example-simple.ics");
+			CalendarImpl calendar = CalReader.readFile("example.ics");
+			calendar.setSortType("Tidspunkt");
+			calendar.sort();
             for (CalEvent event : calendar) {
 				System.out.println(event);
 			}

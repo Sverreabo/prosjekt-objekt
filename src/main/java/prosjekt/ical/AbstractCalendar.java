@@ -6,12 +6,11 @@ import java.util.Comparator;
 import java.util.Iterator;
 import java.util.List;
 
-public class Calendar implements Iterable<CalEvent> {
+public abstract class AbstractCalendar implements Iterable<CalEvent> {
     
     private List<CalEvent> events = new ArrayList<>();
-	private String metaData;
 
-    public Calendar() {
+    public AbstractCalendar() {
 
     }
 
@@ -19,12 +18,6 @@ public class Calendar implements Iterable<CalEvent> {
         if (event == null) throw new IllegalArgumentException();
         this.events.add(event);
     }
-
-	public void setMetaData(String metaData) {
-		if (metaData == null) throw new IllegalArgumentException();
-
-		this.metaData = metaData;
-	}
 
 	@Override
 	public String toString() {
@@ -38,10 +31,6 @@ public class Calendar implements Iterable<CalEvent> {
 
 	public CalEvent get(int n) {
 		return this.events.get(n);
-	}
-
-	public void sort() {
-		Collections.sort(events);
 	}
 
 	public void sort(Comparator<CalEvent> comparator) {

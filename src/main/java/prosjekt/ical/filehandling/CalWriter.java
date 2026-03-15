@@ -3,10 +3,10 @@ package prosjekt.ical.filehandling;
 import java.io.File;
 import java.util.Scanner;
 
-import prosjekt.ical.Calendar;
+import prosjekt.ical.CalendarImpl;
 
 public class CalWriter {
-    private static void writeFile(Calendar calendar, String filename) {
+    private static void writeFile(CalendarImpl calendar, String filename) {
         if (calendar == null || filename == null) throw new IllegalArgumentException();
 
         

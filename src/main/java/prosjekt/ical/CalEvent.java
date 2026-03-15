@@ -28,6 +28,12 @@ public class CalEvent implements Comparable<CalEvent> {
         properties.put(key, value);
     }
 
+    public boolean isTimeNull() {
+        // startTime og endTime defineres ikke i konstruktøren, men må settes med addProperty.
+        // Metoder som er avhengige av disse må sjekke dette
+        return this.startTime == null || this.endTime == null;
+    }
+
     public String get(String key) {
         return properties.get(key);
     }
@@ -42,11 +48,15 @@ public class CalEvent implements Comparable<CalEvent> {
 
 	@Override
 	public String toString() {
+        if (this.isTimeNull()) return this.summary;
+
 		return DateHandler.toLocalString(this.startTime) + " : " + this.summary;
 	}
 
 	@Override
 	public int compareTo(CalEvent event) {
+        if (this.isTimeNull()) throw new IllegalStateException("Event har ikke tidspunkt!");
+
 		return this.startTime.compareTo(event.startTime);
 	}
     

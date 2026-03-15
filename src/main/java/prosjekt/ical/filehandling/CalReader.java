@@ -7,7 +7,8 @@ import java.util.Iterator;
 import java.util.Scanner;
 
 import prosjekt.ical.CalEvent;
-import prosjekt.ical.Calendar;
+import prosjekt.ical.AbstractCalendar;
+import prosjekt.ical.CalendarImpl;
 
 public class CalReader {
 
@@ -38,13 +39,13 @@ public class CalReader {
         return lines;
     }
 
-    public static Calendar readFile(String filename) throws FileNotFoundException, FileParsingException {
+    public static CalendarImpl readFile(String filename) throws FileNotFoundException, FileParsingException {
         if (filename == null) throw new IllegalArgumentException();
 
         ArrayList<String> lines = _fileLines(filename);
         Iterator<String> iterator = lines.iterator();
         
-        Calendar calendar = new Calendar();
+        CalendarImpl calendar = new CalendarImpl();
 
         // ICAL-filen inneholder metadata som tilhører selve kalenderen.
         // Dette vil vi lagre til senere slik at vi kan gi ut den samme metadataen.
@@ -53,6 +54,7 @@ public class CalReader {
         while (iterator.hasNext()) {
             String line = iterator.next();
             metaData.append(line);
+            metaData.append("\n");
 
             if (line.equals("BEGIN:VEVENT")) {
                 break; // Vi er ferdige med å lese metadata

@@ -13,7 +13,7 @@ import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.VBox;
 import prosjekt.ical.CalEvent;
-import prosjekt.ical.Calendar;
+import prosjekt.ical.CalendarImpl;
 import prosjekt.ical.filehandling.CalReader;
 import prosjekt.ical.filehandling.FileParsingException;
 
@@ -37,7 +37,7 @@ public class ProsjektController extends AbstractController {
         generalDeleteButton,
         detailsSaveChangesButton;
 
-    private Calendar calendar;
+    private CalendarImpl calendar;
     private CalEvent selectedEvent;
 
     @FXML
@@ -55,18 +55,17 @@ public class ProsjektController extends AbstractController {
             }
         );
 
+        // Last inn kalender
+        this.loadFromFile("example.ics");
+
         // Initialiser valg av sortering
-        SortingChoiceBox.getItems().addAll("Tidspunkt", "Alfabetisk");
+        SortingChoiceBox.getItems().addAll(calendar.getSupportedSortTypes());
         SortingChoiceBox.setValue("Tidspunkt");
 
         SortingChoiceBox.setOnAction(event -> {
             this.handleSortingChanged();
         });
-        
 
-        // Last inn kalender
-        this.loadFromFile("example.ics");
-        
     }
 
     @FXML
@@ -123,14 +122,21 @@ public class ProsjektController extends AbstractController {
     }
 
     private void handleSelectedChanged(int index) {
-        
-        generalDeleteButton.setDisable(false);
-        detailsSaveChangesButton.setDisable(true);
 
         ObservableList<Node> detailsChildren = detailsVBox.getChildren();
         detailsChildren.clear();
 
+        detailsSaveChangesButton.setDisable(true);
+
+        if (index == -1) {
+            // Noe var valgt -> Ingenting valgt
+            this.selectedEvent = null;
+            generalDeleteButton.setDisable(true);
+            return;
+        }
+        
         this.selectedEvent = calendar.get(index);
+        generalDeleteButton.setDisable(false);
 
         Label header = new Label(selectedEvent.getSummary());
         header.setStyle("-fx-font-family: 'Courier New';");
@@ -171,6 +177,9 @@ public class ProsjektController extends AbstractController {
     }
 
     private void handleSortingChanged() {
-        System.out.println("TODO");
+        String newSortType = SortingChoiceBox.getValue();
+        calendar.setSortType(newSortType);
+        calendar.sort();
+        this.renderCalendarListView();
     }
 }
