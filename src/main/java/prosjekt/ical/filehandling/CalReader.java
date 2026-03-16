@@ -7,7 +7,6 @@ import java.util.Iterator;
 import java.util.Scanner;
 
 import prosjekt.ical.CalEvent;
-import prosjekt.ical.AbstractCalendar;
 import prosjekt.ical.CalendarImpl;
 
 public class CalReader {

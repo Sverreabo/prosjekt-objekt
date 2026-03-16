@@ -14,7 +14,7 @@ import javafx.scene.layout.Region;
 import javafx.scene.layout.VBox;
 import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
-import prosjekt.ical.filehandling.CalReader;
+import prosjekt.ical.filehandling.FileHandler;
 import prosjekt.ical.filehandling.FileParsingException;
 
 import java.io.FileNotFoundException;
@@ -39,6 +39,7 @@ public class ProsjektController extends AbstractController {
 
     private CalendarImpl calendar;
     private CalEvent selectedEvent;
+    private FileHandler fileHandler;
 
     @FXML
     private void initialize() {
@@ -47,6 +48,9 @@ public class ProsjektController extends AbstractController {
 
     @Override
     protected void onStageReady() {
+        // onStageReady kalles av AbstractController når den er klar.
+        // Dette er nødvendig for å bruke this.setWindowTitle
+
         // Legg til listener for valg i listview
         listView.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
         listView.getSelectionModel().selectedIndexProperty().addListener(
@@ -56,7 +60,7 @@ public class ProsjektController extends AbstractController {
         );
 
         // Last inn kalender
-        this.loadFromFile("example.ics");
+        this.loadFromFile("<DEFAULT>", true);
 
         // Initialiser valg av sortering
         SortingChoiceBox.getItems().addAll(calendar.getSupportedSortTypes());
@@ -84,23 +88,40 @@ public class ProsjektController extends AbstractController {
         System.out.println("TODO");
     }
 
-    private void loadFromFile(String filename) {
-        if (filename == null) throw new IllegalArgumentException();
+    private void loadFromFile(String filename, boolean failSilently) {
+        // Laster data fra filename inn i this.calendar
+        // Ved feil: Setter this.calendar til en tom kalender
+        // failSilently er false -> Feilmelding til brukeren
 
-        
+        if (filename == null) throw new IllegalArgumentException("filename kan ikke være null");
+
+        this.fileHandler = new FileHandler(filename);
+
+        boolean didFail = false;
         try {
-            calendar = CalReader.readFile(filename);
+            calendar = this.fileHandler.read();
             this.setWindowTitle(filename);
 
             calendar.sort();
             this.renderCalendarListView();
 
         } catch (FileNotFoundException e) {
-            FXUtility.alertBox("Fil ikke funnet", "Fant ikke filen '" + filename + "'.");
+            if (!failSilently) {
+                FXUtility.alertBox("Fil ikke funnet", "Fant ikke filen '" + filename + "'.");
+            }
+            didFail = true;
 
         } catch (FileParsingException e) {
-            FXUtility.alertBox("Feil under lesing av fil", 
+            if (!failSilently) {
+                FXUtility.alertBox("Feil under lesing av fil", 
                 "Følgende feil ved lesing av '" + filename + "':\n" + e.getMessage());
+            }
+            didFail = true;
+            
+        } finally {
+            if (didFail) {
+                calendar = new CalendarImpl();
+            }
         }
         
     }

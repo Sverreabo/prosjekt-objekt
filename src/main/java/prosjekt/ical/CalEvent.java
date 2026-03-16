@@ -1,10 +1,13 @@
 package prosjekt.ical;
 
 import java.util.Map;
+
+import prosjekt.ical.model.CalendarEventInterface;
+
 import java.time.ZonedDateTime;
 import java.util.HashMap;
 
-public class CalEvent implements Comparable<CalEvent> {
+public class CalEvent implements CalendarEventInterface {
 
     private String summary = "Unnamed Event";
     private ZonedDateTime startTime;
@@ -28,10 +31,23 @@ public class CalEvent implements Comparable<CalEvent> {
         properties.put(key, value);
     }
 
+    @Override
     public boolean isTimeNull() {
         // startTime og endTime defineres ikke i konstruktøren, men må settes med addProperty.
         // Metoder som er avhengige av disse må sjekke dette
         return this.startTime == null || this.endTime == null;
+    }
+
+    @Override
+    public ZonedDateTime getStartTime() {
+        if (isTimeNull()) throw new IllegalStateException("Tidspunkt ikke satt");
+        return this.startTime;
+    }
+
+    @Override
+    public ZonedDateTime getEndTime() {
+        if (isTimeNull()) throw new IllegalStateException("Tidspunkt ikke satt");
+        return this.endTime;
     }
 
     public String get(String key) {
@@ -42,6 +58,7 @@ public class CalEvent implements Comparable<CalEvent> {
         return new HashMap<>(this.properties);
     }
 
+    @Override
     public String getSummary() {
         return this.summary;
     }
@@ -54,10 +71,10 @@ public class CalEvent implements Comparable<CalEvent> {
 	}
 
 	@Override
-	public int compareTo(CalEvent event) {
+	public int compareTo(CalendarEventInterface event) {
         if (this.isTimeNull()) throw new IllegalStateException("Event har ikke tidspunkt!");
 
-		return this.startTime.compareTo(event.startTime);
+		return this.startTime.compareTo(event.getStartTime());
 	}
     
     

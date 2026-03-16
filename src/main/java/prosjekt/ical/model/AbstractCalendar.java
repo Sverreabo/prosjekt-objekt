@@ -1,10 +1,12 @@
-package prosjekt.ical;
+package prosjekt.ical.model;
 
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.Iterator;
 import java.util.List;
+
+import prosjekt.ical.CalEvent;
 
 public abstract class AbstractCalendar implements Iterable<CalEvent> {
     

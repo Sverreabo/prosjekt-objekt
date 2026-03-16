@@ -3,6 +3,8 @@ package prosjekt.ical;
 import java.util.Comparator;
 import java.util.List;
 
+import prosjekt.ical.model.AbstractCalendar;
+
 public class CalendarImpl extends AbstractCalendar {
 
 	private String metaData;
