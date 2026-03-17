@@ -1,8 +1,11 @@
 package prosjekt;
 
+import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.Node;
+import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
+import javafx.scene.control.ButtonType;
 import javafx.scene.control.ChoiceBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
@@ -12,14 +15,11 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.VBox;
+
+import java.util.List;
+import java.util.Optional;
+
 import prosjekt.ical.CalEvent;
-import prosjekt.ical.CalendarImpl;
-import prosjekt.ical.filehandling.FileHandler;
-import prosjekt.ical.filehandling.FileParsingException;
-
-import java.io.FileNotFoundException;
-
-import javafx.collections.ObservableList;
 
 public class ProsjektController extends AbstractController {
     @FXML
@@ -33,23 +33,27 @@ public class ProsjektController extends AbstractController {
 
     @FXML
     private Button 
-        generalSaveChangesButton,
-        generalDeleteButton,
+        newEventButton,
+        deleteButton,
         detailsSaveChangesButton;
 
-    private CalendarImpl calendar;
-    private CalEvent selectedEvent;
-    private FileHandler fileHandler;
+    private AppHandler appHandler;
+    private CalEvent selectedEvent = null;
 
     @FXML
     private void initialize() {
-        
+        // Laster inn default kalender fra fil
+        appHandler = new AppHandler();
     }
 
     @Override
     protected void onStageReady() {
         // onStageReady kalles av AbstractController når den er klar.
         // Dette er nødvendig for å bruke this.setWindowTitle
+
+        this.setWindowTitle(appHandler.getFilename());
+
+        this.renderCalendarListView();
 
         // Legg til listener for valg i listview
         listView.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
@@ -59,12 +63,9 @@ public class ProsjektController extends AbstractController {
             }
         );
 
-        // Last inn kalender
-        this.loadFromFile("<DEFAULT>", true);
-
         // Initialiser valg av sortering
-        SortingChoiceBox.getItems().addAll(calendar.getSupportedSortTypes());
-        SortingChoiceBox.setValue("Tidspunkt");
+        SortingChoiceBox.getItems().addAll(appHandler.getSupportedSortTypes());
+        SortingChoiceBox.setValue(appHandler.getSortType());
 
         SortingChoiceBox.setOnAction(event -> {
             this.handleSortingChanged();
@@ -73,13 +74,29 @@ public class ProsjektController extends AbstractController {
     }
 
     @FXML
-    private void handleGeneralSaveChanges() {
+    private void handleNewEvent() {
         System.out.println("TODO");
     }
 
     @FXML
-    private void handleGeneralDelete() {
-        System.out.println("TOasdDO");
+    private void handleDelete() {
+        
+        List<Integer> selectedIndices = this.listView.getSelectionModel().getSelectedIndices();
+        
+        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        alert.setTitle("Bekreft sletting");
+        alert.setHeaderText("Du er i ferd med å slette " + selectedIndices.size() + " hendelse(r)");
+        alert.setContentText("Dette kan ikke gjøres om");
+        
+        Optional<ButtonType> result = alert.showAndWait();
+
+        if (!result.isPresent() || result.get() != ButtonType.OK) {
+            return;
+        }
+
+        appHandler.removeAllIndices(selectedIndices);
+
+        this.renderCalendarListView();
 
     }
 
@@ -88,61 +105,34 @@ public class ProsjektController extends AbstractController {
         System.out.println("TODO");
     }
 
-    private void loadFromFile(String filename, boolean failSilently) {
-        // Laster data fra filename inn i this.calendar
-        // Ved feil: Setter this.calendar til en tom kalender
-        // failSilently er false -> Feilmelding til brukeren
-
-        if (filename == null) throw new IllegalArgumentException("filename kan ikke være null");
-
-        this.fileHandler = new FileHandler(filename);
-
-        boolean didFail = false;
-        try {
-            calendar = this.fileHandler.read();
-            this.setWindowTitle(filename);
-
-            calendar.sort();
-            this.renderCalendarListView();
-
-        } catch (FileNotFoundException e) {
-            if (!failSilently) {
-                FXUtility.alertBox("Fil ikke funnet", "Fant ikke filen '" + filename + "'.");
-            }
-            didFail = true;
-
-        } catch (FileParsingException e) {
-            if (!failSilently) {
-                FXUtility.alertBox("Feil under lesing av fil", 
-                "Følgende feil ved lesing av '" + filename + "':\n" + e.getMessage());
-            }
-            didFail = true;
-            
-        } finally {
-            if (didFail) {
-                calendar = new CalendarImpl();
-            }
-        }
-        
-    }
-
     private void renderCalendarListView() {
         // Tegner hele listview på nytt
         ObservableList<String> list = listView.getItems();
         list.clear();
 
-        for (CalEvent event : calendar) {
+        for (CalEvent event : appHandler) {
             list.add(event.toString());
         }
     }
 
     private void renderCalendarListView(int n) {
         // Tegner kun indeks n på nytt
-        CalEvent event = calendar.get(n);
+        CalEvent event = appHandler.getEvent(n);
         listView.getItems().set(n, event.toString());
     }
 
+    private void setSelectedEvent(CalEvent event) {
+        // Noen knapptilstander følger tilstanden til this.selectedEvent
+        // null er gyldig og betyr at ingen event er valgt
+
+        this.selectedEvent = event;
+        
+        deleteButton.setDisable(event == null);
+        
+    }
+
     private void handleSelectedChanged(int index) {
+        // Genererer detaljer-tabben
 
         ObservableList<Node> detailsChildren = detailsVBox.getChildren();
         detailsChildren.clear();
@@ -151,13 +141,11 @@ public class ProsjektController extends AbstractController {
 
         if (index == -1) {
             // Noe var valgt -> Ingenting valgt
-            this.selectedEvent = null;
-            generalDeleteButton.setDisable(true);
+            this.setSelectedEvent(null);
             return;
         }
         
-        this.selectedEvent = calendar.get(index);
-        generalDeleteButton.setDisable(false);
+        this.setSelectedEvent(appHandler.getEvent(index));
 
         Label header = new Label(selectedEvent.getSummary());
         header.setStyle("-fx-font-family: 'Courier New';");
@@ -199,8 +187,7 @@ public class ProsjektController extends AbstractController {
 
     private void handleSortingChanged() {
         String newSortType = SortingChoiceBox.getValue();
-        calendar.setSortType(newSortType);
-        calendar.sort();
+        appHandler.sortBy(newSortType);
         this.renderCalendarListView();
     }
 }

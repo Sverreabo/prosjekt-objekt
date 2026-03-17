@@ -5,7 +5,6 @@ import java.io.FileNotFoundException;
 import prosjekt.ical.CalendarImpl;
 
 public class FileHandler {
-    private static final String DEFAULT_FILENAME = "example.ics";
     private String filename;
 
     public FileHandler(String filename) {
@@ -13,15 +12,24 @@ public class FileHandler {
             throw new IllegalArgumentException("filename kan ikke være null eller tom");
         }
 
-        this.filename = filename.equals("<DEFAULT>") ? DEFAULT_FILENAME : filename;
+        this.filename = filename;
     }
 
     public CalendarImpl read() throws FileNotFoundException, FileParsingException {
-        return CalReader.readFile(this.filename);
+        
+        CalendarImpl calendar = CalReader.readFile(this.filename);
+        calendar.sort();
+
+        return calendar;
     }
 
     public void write() {
+        
         // TODO
         
+    }
+
+    public String getFilename() {
+        return this.filename;
     }
 }
