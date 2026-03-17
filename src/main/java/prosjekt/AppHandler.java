@@ -4,12 +4,12 @@ import java.io.FileNotFoundException;
 import java.util.Iterator;
 import java.util.List;
 
+import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
 import prosjekt.ical.filehandling.FileHandler;
 import prosjekt.ical.filehandling.FileParsingException;
-import prosjekt.ical.model.ICalEvent;
 
-public class AppHandler implements Iterable<ICalEvent> {
+public class AppHandler implements Iterable<CalEvent> {
     // AppHandler håndterer logikken og delegerer
     
     private static final String DEFAULT_FILENAME = "example.ics";
@@ -39,13 +39,16 @@ public class AppHandler implements Iterable<ICalEvent> {
         if (indices.contains(null)) {
             throw new IllegalArgumentException("indices kan ikke inneholde null");
         }
+    
+        List<Integer> sortedIndices = List.copyOf(indices);
+        sortedIndices.sort(Integer::compare);
 
         for (int i = indices.size() - 1; i >= 0; i--) {
-            this.calendar.remove((int)indices.get(i));
+            this.calendar.remove((int)sortedIndices.get(i));
         }
     }
 
-    public ICalEvent getEvent(int n) {
+    public CalEvent getEvent(int n) {
         return this.calendar.get(n);
     }
 
@@ -67,7 +70,7 @@ public class AppHandler implements Iterable<ICalEvent> {
     }
 
 	@Override
-	public Iterator<ICalEvent> iterator() {
+	public Iterator<CalEvent> iterator() {
 		return this.calendar.iterator();
 	}
 }

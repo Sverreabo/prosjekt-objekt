@@ -7,15 +7,15 @@ import java.util.Iterator;
 import java.util.List;
 
 
-public abstract class AbstractCalendar implements Iterable<ICalEvent> {
+public abstract class AbstractCalendar<TEvent extends ICalEvent> implements Iterable<TEvent> {
     
-    private List<ICalEvent> events = new ArrayList<>();
+    private List<TEvent> events = new ArrayList<>();
 
     public AbstractCalendar() {
 
     }
 
-    public void addEvent(ICalEvent event) {
+    public void addEvent(TEvent event) {
         if (event == null) throw new IllegalArgumentException();
 
 		// Kunne sjekket om event allerede er i listen men dette blir veldig
@@ -36,11 +36,11 @@ public abstract class AbstractCalendar implements Iterable<ICalEvent> {
 	}
 
 	@Override
-	public Iterator<ICalEvent> iterator() {
+	public Iterator<TEvent> iterator() {
 		return events.iterator();
 	}
 
-	public ICalEvent get(int n) {
+	public TEvent get(int n) {
 		this.validateIndex(n);
 		return this.events.get(n);
 	}

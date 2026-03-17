@@ -5,7 +5,7 @@ import java.util.List;
 
 import prosjekt.ical.model.AbstractCalendar;
 
-public class CalendarImpl extends AbstractCalendar {
+public class CalendarImpl extends AbstractCalendar<CalEvent> {
 
 	private String metaData;
 
