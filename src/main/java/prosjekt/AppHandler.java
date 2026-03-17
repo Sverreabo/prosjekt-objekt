@@ -1,6 +1,7 @@
 package prosjekt;
 
 import java.io.FileNotFoundException;
+import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
@@ -40,7 +41,7 @@ public class AppHandler implements Iterable<CalEvent> {
             throw new IllegalArgumentException("indices kan ikke inneholde null");
         }
     
-        List<Integer> sortedIndices = List.copyOf(indices);
+        List<Integer> sortedIndices = new ArrayList<>(indices);
         sortedIndices.sort(Integer::compare);
 
         for (int i = indices.size() - 1; i >= 0; i--) {
