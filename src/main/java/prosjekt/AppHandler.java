@@ -4,12 +4,12 @@ import java.io.FileNotFoundException;
 import java.util.Iterator;
 import java.util.List;
 
-import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
 import prosjekt.ical.filehandling.FileHandler;
 import prosjekt.ical.filehandling.FileParsingException;
+import prosjekt.ical.model.ICalEvent;
 
-public class AppHandler implements Iterable<CalEvent> {
+public class AppHandler implements Iterable<ICalEvent> {
     // AppHandler håndterer logikken og delegerer
     
     private static final String DEFAULT_FILENAME = "example.ics";
@@ -45,7 +45,7 @@ public class AppHandler implements Iterable<CalEvent> {
         }
     }
 
-    public CalEvent getEvent(int n) {
+    public ICalEvent getEvent(int n) {
         return this.calendar.get(n);
     }
 
@@ -67,7 +67,7 @@ public class AppHandler implements Iterable<CalEvent> {
     }
 
 	@Override
-	public Iterator<CalEvent> iterator() {
+	public Iterator<ICalEvent> iterator() {
 		return this.calendar.iterator();
 	}
 }

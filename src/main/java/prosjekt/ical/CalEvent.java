@@ -2,12 +2,12 @@ package prosjekt.ical;
 
 import java.util.Map;
 
-import prosjekt.ical.model.CalendarEventInterface;
+import prosjekt.ical.model.ICalEvent;
 
 import java.time.ZonedDateTime;
 import java.util.HashMap;
 
-public class CalEvent implements CalendarEventInterface {
+public class CalEvent implements ICalEvent {
 
     private String summary = "Unnamed Event";
     private ZonedDateTime startTime;
@@ -71,7 +71,7 @@ public class CalEvent implements CalendarEventInterface {
 	}
 
 	@Override
-	public int compareTo(CalendarEventInterface event) {
+	public int compareTo(ICalEvent event) {
         if (this.isTimeNull()) throw new IllegalStateException("Event har ikke tidspunkt!");
 
 		return this.startTime.compareTo(event.getStartTime());

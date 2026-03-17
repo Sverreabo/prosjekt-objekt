@@ -31,7 +31,7 @@ public class CalendarImpl extends AbstractCalendar {
 
 	public void sort() {
 		if (this.sortType.equals("Alfabetisk")) {
-			this.sort(new AlphabeticEventComparator());
+			this.sort(new AlphabeticalEventComparator());
 		} else if (this.sortType.equals("Tidspunkt")) {
 			this.sort(Comparator.naturalOrder());
 		} else {

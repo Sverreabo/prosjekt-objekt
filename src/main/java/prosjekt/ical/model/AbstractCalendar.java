@@ -6,17 +6,16 @@ import java.util.Comparator;
 import java.util.Iterator;
 import java.util.List;
 
-import prosjekt.ical.CalEvent;
 
-public abstract class AbstractCalendar implements Iterable<CalEvent> {
+public abstract class AbstractCalendar implements Iterable<ICalEvent> {
     
-    private List<CalEvent> events = new ArrayList<>();
+    private List<ICalEvent> events = new ArrayList<>();
 
     public AbstractCalendar() {
 
     }
 
-    public void addEvent(CalEvent event) {
+    public void addEvent(ICalEvent event) {
         if (event == null) throw new IllegalArgumentException();
 
 		// Kunne sjekket om event allerede er i listen men dette blir veldig
@@ -37,16 +36,16 @@ public abstract class AbstractCalendar implements Iterable<CalEvent> {
 	}
 
 	@Override
-	public Iterator<CalEvent> iterator() {
+	public Iterator<ICalEvent> iterator() {
 		return events.iterator();
 	}
 
-	public CalEvent get(int n) {
+	public ICalEvent get(int n) {
 		this.validateIndex(n);
 		return this.events.get(n);
 	}
 
-	public void sort(Comparator<CalEvent> comparator) {
+	public void sort(Comparator<ICalEvent> comparator) {
 		if (comparator == null) {
 			throw new IllegalArgumentException("comparator kan ikke være null");
 		}

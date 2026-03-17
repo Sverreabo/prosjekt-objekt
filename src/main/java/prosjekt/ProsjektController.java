@@ -20,6 +20,7 @@ import java.util.List;
 import java.util.Optional;
 
 import prosjekt.ical.CalEvent;
+import prosjekt.ical.model.ICalEvent;
 
 public class ProsjektController extends AbstractController {
     @FXML
@@ -110,22 +111,24 @@ public class ProsjektController extends AbstractController {
         ObservableList<String> list = listView.getItems();
         list.clear();
 
-        for (CalEvent event : appHandler) {
+        for (ICalEvent event : appHandler) {
             list.add(event.toString());
         }
     }
 
     private void renderCalendarListView(int n) {
         // Tegner kun indeks n på nytt
-        CalEvent event = appHandler.getEvent(n);
+        ICalEvent event = appHandler.getEvent(n);
         listView.getItems().set(n, event.toString());
     }
 
-    private void setSelectedEvent(CalEvent event) {
+    private void setSelectedEvent(ICalEvent event) {
         // Noen knapptilstander følger tilstanden til this.selectedEvent
         // null er gyldig og betyr at ingen event er valgt
-
-        this.selectedEvent = event;
+        if (!(event instanceof CalEvent)) {
+            throw new IllegalArgumentException("event må være av type CalEvent");
+        }
+        this.selectedEvent = (CalEvent)event;
         
         deleteButton.setDisable(event == null);
         

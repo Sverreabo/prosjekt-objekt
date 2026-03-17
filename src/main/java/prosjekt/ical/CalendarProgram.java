@@ -4,6 +4,7 @@ import java.io.FileNotFoundException;
 
 import prosjekt.ical.filehandling.CalReader;
 import prosjekt.ical.filehandling.FileParsingException;
+import prosjekt.ical.model.ICalEvent;
 
 public class CalendarProgram {
     public static void main(String[] args) {
@@ -12,7 +13,7 @@ public class CalendarProgram {
 			CalendarImpl calendar = CalReader.readFile("example.ics");
 			calendar.setSortType("Tidspunkt");
 			calendar.sort();
-            for (CalEvent event : calendar) {
+            for (ICalEvent event : calendar) {
 				System.out.println(event);
 			}
 
