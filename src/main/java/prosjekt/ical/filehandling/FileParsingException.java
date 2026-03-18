@@ -11,5 +11,9 @@ public class FileParsingException extends IOException {
     public FileParsingException(String message) {
         super(message);
     }
+
+    public FileParsingException(IOException e) {
+        super(e);
+    }
     
 }

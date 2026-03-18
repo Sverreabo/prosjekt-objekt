@@ -1,41 +1,43 @@
 package prosjekt.ical.filehandling;
 
-import java.io.File;
+import java.io.BufferedReader;
 import java.io.FileNotFoundException;
+import java.io.FileReader;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.Scanner;
 
 import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
 
 public class CalReader {
 
-    private static ArrayList<String> _fileLines(String filename) throws FileNotFoundException {
+    private static ArrayList<String> _fileLines(String filename) throws FileNotFoundException, FileParsingException {
         // Leser filen inn i en liste
         
-        Scanner scanner = new Scanner(new File(filename));
+        try (BufferedReader reader = new BufferedReader(new FileReader(filename))) {
 
-        ArrayList<String> lines = new ArrayList<>();
-        while (scanner.hasNextLine()) {
-            String line = scanner.nextLine();
+            ArrayList<String> lines = new ArrayList<>();
+            while (reader.ready()) {
+                String line = reader.readLine();
 
-            if (line.length() == 0) continue; // Ignorer tomme linjer
+                if (line.length() == 0) continue; // Ignorer tomme linjer
 
-            // Hvis en linje starter med en tab eller space skal den settes
-            //  sammen med forrige linje
-            char firstChar = line.charAt(0);
-            if (firstChar == '\t' || firstChar == ' ') {
-                String lastLine = lines.removeLast();
-                line = lastLine + line.substring(1);
+                // Hvis en linje starter med en tab eller space skal den settes
+                //  sammen med forrige linje
+                char firstChar = line.charAt(0);
+                if (firstChar == '\t' || firstChar == ' ') {
+                    String lastLine = lines.removeLast();
+                    line = lastLine + line.substring(1);
+                }
+
+                lines.add(line);
             }
+            return lines;
 
-            lines.add(line);
+        } catch (IOException e) {
+            throw new FileParsingException(e);
         }
-        
-        scanner.close();
-
-        return lines;
     }
 
     public static CalendarImpl readFile(String filename) throws FileNotFoundException, FileParsingException {
