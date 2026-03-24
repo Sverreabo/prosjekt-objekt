@@ -1,14 +1,42 @@
 package prosjekt.ical.filehandling;
 
-import java.io.File;
-import java.util.Scanner;
+import java.io.FileWriter;
+import java.io.IOException;
 
+import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
 
 public class CalWriter {
-    private static void writeFile(CalendarImpl calendar, String filename) {
+    private static void _writeFile(String content, String filename) throws FileWritingException {
+        
+        try (FileWriter writer = new FileWriter(filename)) {
+
+            writer.write(content);
+
+        } catch (IOException e) {
+            throw new FileWritingException(e);
+        }
+    }
+
+    public static void writeFile(CalendarImpl calendar, String filename) throws FileWritingException {
         if (calendar == null || filename == null) throw new IllegalArgumentException();
 
+        StringBuilder fileContent = new StringBuilder();
+        fileContent.append("BEGIN:VCALENDAR\n");
+        fileContent.append(calendar.getMetaData());
+
+        for (CalEvent event : calendar) {
+            fileContent.append("BEGIN:VEVENT\n");
+            
+            event.getProperties().forEach((key, value) -> {
+                fileContent.append(key + ":" + value + "\n");
+            });
+            
+            fileContent.append("END:VEVENT\n");
+        }
+
+        fileContent.append("END:VCALENDAR\n");
         
+        _writeFile(fileContent.toString(), filename);
     }
 }

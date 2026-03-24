@@ -23,10 +23,10 @@ public class FileHandler {
         return calendar;
     }
 
-    public void write() {
-        
-        // TODO
-        
+    public void write(CalendarImpl calendar) throws FileWritingException {
+
+        calendar.sort();
+        CalWriter.writeFile(calendar, filename);
     }
 
     public String getFilename() {

@@ -48,18 +48,32 @@ public class CalReader {
         
         CalendarImpl calendar = new CalendarImpl();
 
+        // Hopp frem til vi har funnet BEGIN:VCALENDAR
+        while (iterator.hasNext()) {
+            String line = iterator.next();
+
+            if (line.equals("BEGIN:VCALENDAR")) {
+                break; // Vi er ferdige med å lese metadata
+            }
+        }
+        
+        // Hvis vi har sett igjennom hele filen uten å finne BEGIN:VCALENDAR
+        if (!iterator.hasNext()) {
+            throw new FileParsingException("Fant ingen kalender i filen");
+        }
+
         // ICAL-filen inneholder metadata som tilhører selve kalenderen.
         // Dette vil vi lagre til senere slik at vi kan gi ut den samme metadataen.
         StringBuilder metaData = new StringBuilder();
-
         while (iterator.hasNext()) {
             String line = iterator.next();
-            metaData.append(line);
-            metaData.append("\n");
 
             if (line.equals("BEGIN:VEVENT")) {
                 break; // Vi er ferdige med å lese metadata
             }
+
+            metaData.append(line);
+            metaData.append("\n");
         }
 
         calendar.setMetaData(metaData.toString());
