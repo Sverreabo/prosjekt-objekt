@@ -25,7 +25,11 @@ public class CalEvent implements ICalEvent {
         } else if (key.equals("DTEND")) {
             this.endTime = DateHandler.fromISO(value);
         } else if (key.equals("SUMMARY")) {
-            this.summary = value.replace("\\n", " ");
+            String summary = value.replace("\\n", " ").strip();
+            if (summary.length() == 0) {
+                throw new IllegalArgumentException("Summary kan ikke være en tom streng");
+            }
+            this.summary = summary;
         }
 
         properties.put(key, value);

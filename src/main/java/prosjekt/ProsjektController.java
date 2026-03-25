@@ -1,5 +1,6 @@
 package prosjekt;
 
+import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.Node;
@@ -7,6 +8,7 @@ import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.ChoiceBox;
+import javafx.scene.control.Dialog;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.control.SelectionMode;
@@ -16,8 +18,13 @@ import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.VBox;
 
+import java.time.ZoneId;
+import java.time.ZoneOffset;
+import java.time.ZonedDateTime;
 import java.util.List;
 import java.util.Optional;
+import java.util.TimeZone;
+import java.util.stream.IntStream;
 
 import prosjekt.ical.CalEvent;
 
@@ -75,7 +82,60 @@ public class ProsjektController extends AbstractController {
 
     @FXML
     private void handleNewEvent() {
-        System.out.println("TODO");
+        
+        Dialog<ButtonType> dialog = new Dialog<>();
+        
+        dialog.setTitle("Ny hendelse");
+        dialog.getDialogPane().getButtonTypes().addAll(ButtonType.OK, ButtonType.CANCEL);
+
+        TextField textField = new TextField();
+        DateTimePicker startTimePicker = new DateTimePicker();
+        DateTimePicker endTimePicker = new DateTimePicker();
+        ChoiceBox<String> timeZoneChoice = new ChoiceBox<String>(FXCollections.observableArrayList(
+            IntStream.rangeClosed(-12, 12)
+            .boxed()
+            .map((hour) -> (ZoneOffset.ofHours(hour).toString()))
+            .toList()
+        ));
+        
+        timeZoneChoice.setValue(ZoneOffset.ofHours(1).toString());
+        
+        List<Label> labels = List.of(
+            new Label("Navn:"),
+            new Label("Starttid:"),
+            new Label("Slutttid:"),
+            new Label("Tidssone:")
+        );
+        labels.forEach(label -> label.setStyle("-fx-padding: 10px"));
+
+        VBox vBox = new VBox(
+            new HBox(labels.get(0), textField),
+            new HBox(labels.get(1), startTimePicker),
+            new HBox(labels.get(2), endTimePicker),
+            new HBox(labels.get(3), timeZoneChoice)
+        );
+        
+        dialog.getDialogPane().setContent(vBox);
+
+        Optional<ButtonType> result = dialog.showAndWait();
+        
+        if (!result.isPresent() || result.get() != ButtonType.OK) {
+            return;
+        }
+
+        try {
+            appHandler.addEvent(
+                textField.getText(),
+                startTimePicker.getDateTimeValue(),
+                endTimePicker.getDateTimeValue(),
+                ZoneOffset.of(timeZoneChoice.getValue())
+            );
+            this.renderCalendarListView();
+
+        } catch (AppException e) {
+            FXUtility.alertBox("Ugyldige data", e.getMessage());
+        }
+
     }
 
     @FXML

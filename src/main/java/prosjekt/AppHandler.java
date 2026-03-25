@@ -1,12 +1,16 @@
 package prosjekt;
 
 import java.io.FileNotFoundException;
+import java.time.LocalDateTime;
+import java.time.ZoneOffset;
+import java.time.ZonedDateTime;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
 import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
+import prosjekt.ical.DateHandler;
 import prosjekt.ical.filehandling.FileHandler;
 import prosjekt.ical.filehandling.FileParsingException;
 
@@ -51,6 +55,23 @@ public class AppHandler implements Iterable<CalEvent> {
 
     public CalEvent getEvent(int n) {
         return this.calendar.get(n);
+    }
+
+    public void addEvent(String summary, LocalDateTime startTime, LocalDateTime endTime, ZoneOffset zoneOffset) throws AppException {
+        if (summary == null || startTime == null || endTime == null || zoneOffset == null) throw new IllegalArgumentException("Argumenter kan ikke være null");
+        if (summary.isBlank()) throw new AppException("Navn kan ikke være tomt");
+        if (endTime.isBefore(startTime)) throw new AppException("Hendelse kan ikke slutte før den begynner");
+        
+        String startTimeISO = DateHandler.toISO(ZonedDateTime.of(startTime, zoneOffset));
+        String endTimeISO = DateHandler.toISO(ZonedDateTime.of(endTime, zoneOffset));
+
+        CalEvent event = new CalEvent();
+        event.addProperty("SUMMARY", summary);
+        event.addProperty("DTSTART", startTimeISO);
+        event.addProperty("DTEND", endTimeISO);
+
+        this.calendar.addEvent(event);
+        this.calendar.sort();
     }
 
     public String getFilename() {
