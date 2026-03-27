@@ -4,7 +4,6 @@ import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.Node;
-import javafx.scene.control.Alert;
 import javafx.scene.control.Button;
 import javafx.scene.control.ButtonType;
 import javafx.scene.control.ChoiceBox;
@@ -18,6 +17,7 @@ import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.VBox;
 
+import java.io.File;
 import java.time.ZoneOffset;
 import java.util.List;
 import java.util.Optional;
@@ -42,7 +42,7 @@ public class ProsjektController extends AbstractController {
         detailsSaveChangesButton;
 
     private AppHandler appHandler;
-    private CalEvent selectedEvent = null;
+    private CalEvent selectedEvent;
 
     @FXML
     private void initialize() {
@@ -55,9 +55,7 @@ public class ProsjektController extends AbstractController {
         // onStageReady kalles av AbstractController når den er klar.
         // Dette er nødvendig for å bruke this.setWindowTitle
 
-        this.setWindowTitle(appHandler.getFilename());
-
-        this.renderCalendarListView();
+        this.resetUI();
 
         // Legg til listener for valg i listview
         listView.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
@@ -75,6 +73,14 @@ public class ProsjektController extends AbstractController {
             this.handleSortingChanged();
         });
 
+    }
+
+    private void resetUI() {
+        this.setSelectedEvent(null);
+        detailsSaveChangesButton.setDisable(true);
+
+        this.setWindowTitle(appHandler.getFilename());
+        this.renderCalendarListView();
     }
 
     @FXML
@@ -139,17 +145,13 @@ public class ProsjektController extends AbstractController {
     private void handleDelete() {
         
         List<Integer> selectedIndices = this.listView.getSelectionModel().getSelectedIndices();
-        
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
-        alert.setTitle("Bekreft sletting");
-        alert.setHeaderText("Du er i ferd med å slette " + selectedIndices.size() + " hendelse(r)");
-        alert.setContentText("Dette kan ikke gjøres om");
-        
-        Optional<ButtonType> result = alert.showAndWait();
 
-        if (!result.isPresent() || result.get() != ButtonType.OK) {
-            return;
-        }
+        boolean proceed = FXUtility.confirmDialog(
+            "Bekreft sletting", 
+            "Du er i ferd med å slette " + selectedIndices.size() + " hendelse(r)",
+            "Dette kan ikke gjøres om"
+        );
+        if (!proceed) return;
 
         appHandler.removeAllIndices(selectedIndices);
 
@@ -160,6 +162,54 @@ public class ProsjektController extends AbstractController {
     @FXML
     private void handleDetailsSaveChanges() {
         System.out.println("TODO");
+    }
+
+    @FXML
+    private void handleSave() {
+        try {
+            appHandler.save();
+            FXUtility.infoBox("Fil lagret", 
+                "Fil lagret til '" + appHandler.getFilename() + "'");
+
+        } catch (AppException e) {
+            FXUtility.alertBox("Feil ved lagring", e.getMessage());
+        }
+    }
+
+    @FXML
+    private void handleSaveAs() {
+        Optional<File> file = FXUtility.saveFileDialog(this.getStage());
+
+        if (file.isEmpty()) return;
+
+        String filename = file.get().getAbsolutePath();
+        try {
+            appHandler.saveAs(filename);
+
+            this.resetUI();
+            
+            FXUtility.infoBox("Fil lagret", 
+                "Fil lagret til '" + appHandler.getFilename() + "'");
+
+        } catch (AppException e) {
+            FXUtility.alertBox("Feil ved fillagring", e.getMessage());
+        }
+    }
+
+    @FXML
+    private void handleOpenFile() {
+        Optional<File> file = FXUtility.openFileDialog(this.getStage());
+        
+        if (file.isEmpty()) return;
+
+        String filename = file.get().getAbsolutePath();
+        try {
+            appHandler.openFile(filename);
+            this.resetUI();
+
+        } catch (AppException e) {
+            FXUtility.alertBox("Feil ved filåpning", e.getMessage());
+        }
     }
 
     private void renderCalendarListView() {

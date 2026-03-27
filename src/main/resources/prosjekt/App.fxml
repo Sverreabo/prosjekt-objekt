@@ -25,9 +25,11 @@
                <children>
                   <MenuBar>
                     <menus>
-                      <Menu mnemonicParsing="false" text="File">
+                      <Menu mnemonicParsing="false" text="Fil">
                         <items>
-                          <MenuItem mnemonicParsing="false" text="Close" />
+                              <MenuItem mnemonicParsing="false" onAction="#handleSave" text="Lagre" />
+                              <MenuItem mnemonicParsing="false" onAction="#handleOpenFile" text="Åpne fil" />
+                          <MenuItem mnemonicParsing="false" onAction="#handleSaveAs" text="Lagre som" />
                         </items>
                       </Menu>
                       <Menu mnemonicParsing="false" text="Edit">
@@ -75,9 +77,9 @@
                                           </AnchorPane>
                                        </content>
                                     </ScrollPane>
-                                    <HBox layoutY="326.0" prefHeight="40.0" prefWidth="300.0" style="-fx-padding: 10px;" spacing="20">
-                                       <Button fx:id="deleteButton" disable="true" mnemonicParsing="false" onAction="#handleDelete" text="Slett" HBox.hgrow="ALWAYS" maxWidth="Infinity" />
-                                       <Button fx:id="newEventButton" mnemonicParsing="false" onAction="#handleNewEvent" text="Ny hendelse" HBox.hgrow="ALWAYS" maxWidth="Infinity" />
+                                    <HBox layoutY="326.0" prefHeight="40.0" prefWidth="300.0" spacing="20" style="-fx-padding: 10px;">
+                                       <Button fx:id="deleteButton" disable="true" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleDelete" text="Slett" HBox.hgrow="ALWAYS" />
+                                       <Button fx:id="newEventButton" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleNewEvent" text="Ny hendelse" HBox.hgrow="ALWAYS" />
                                     </HBox>
                                  </children></AnchorPane>
                         </content>

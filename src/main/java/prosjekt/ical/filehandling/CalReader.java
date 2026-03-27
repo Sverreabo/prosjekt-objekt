@@ -71,6 +71,11 @@ public class CalReader {
             if (line.equals("BEGIN:VEVENT")) {
                 break; // Vi er ferdige med å lese metadata
             }
+            if (line.equals("END:VCALENDAR")) {
+                // Kalender sluttet uten events
+                calendar.setMetaData(metaData.toString());
+                return calendar;
+            }
 
             metaData.append(line);
             metaData.append("\n");

@@ -13,6 +13,7 @@ import prosjekt.ical.CalendarImpl;
 import prosjekt.ical.DateHandler;
 import prosjekt.ical.filehandling.FileHandler;
 import prosjekt.ical.filehandling.FileParsingException;
+import prosjekt.ical.filehandling.FileWritingException;
 
 public class AppHandler implements Iterable<CalEvent> {
     // AppHandler håndterer logikken og delegerer
@@ -30,11 +31,36 @@ public class AppHandler implements Iterable<CalEvent> {
 			this.calendar = this.fileHandler.read();
 		} catch (FileNotFoundException | FileParsingException e) {
             // Hvis vi ikke finner default-filen åpner vi en ny tom kalender
-            System.out.println("err");
+            System.out.println("Fant ikke default-fil. Åpner nytt vindu");
 			this.calendar = new CalendarImpl();
 		}
 
         this.calendar.sort();
+    }
+
+    public void save() throws AppException {
+        try {
+            this.fileHandler.write(this.calendar);
+        } catch (FileWritingException e) {
+            throw new AppException("Kunne ikke skrive til filen");
+        }
+    }
+
+    public void saveAs(String filename) throws AppException {
+        this.fileHandler = new FileHandler(filename);
+        this.save();
+    }
+
+    public void openFile(String filename) throws AppException {
+        this.fileHandler = new FileHandler(filename);
+
+        try {
+            this.calendar = this.fileHandler.read();
+        } catch (FileNotFoundException e) {
+            throw new AppException("Fil ikke funnet");
+        } catch (FileParsingException e) {
+            throw new AppException("Feil under lesing av fil");
+        }
     }
 
     public void removeAllIndices(List<Integer> indices) {

@@ -14,6 +14,12 @@ public abstract class AbstractController {
         this.onStageReady();
     }
 
+    public Stage getStage() {
+        if (this.stage == null) throw new IllegalStateException("Stage er ikke initialisert!");
+
+        return this.stage;
+    }
+
     protected void setWindowTitle(String title) {
         if (title == null) throw new IllegalArgumentException();
         if (this.stage == null) throw new IllegalStateException("Stage er ikke initialisert!");

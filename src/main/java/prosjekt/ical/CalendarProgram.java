@@ -9,26 +9,20 @@ import prosjekt.ical.filehandling.FileWritingException;
 import prosjekt.ical.model.ICalEvent;
 
 public class CalendarProgram {
-    public static void main(String[] args) {
-        
-		try {
-			CalendarImpl calendar = CalReader.readFile("example.ics");
-			calendar.setSortType("Tidspunkt");
-			calendar.sort();
-            for (ICalEvent event : calendar) {
-				System.out.println(event);
-			}
-			CalWriter.writeFile(calendar, "test.ics");
+    public static void main(String[] args) throws FileNotFoundException, FileParsingException, FileWritingException {
 
-		} catch (FileNotFoundException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		} catch (FileParsingException e) {
-			e.printStackTrace();
-		} catch (FileWritingException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
+
+		CalendarImpl calendar = CalReader.readFile("example-simple.ics");
+
+		System.out.println(calendar.getMetaData());
+
+		calendar.setSortType("Tidspunkt");
+		calendar.sort();
+		
+		for (ICalEvent event : calendar) {
+			System.out.println(event);
 		}
+		CalWriter.writeFile(calendar, "test.ics");
 
     }
 }
