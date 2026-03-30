@@ -7,7 +7,7 @@ import prosjekt.ical.model.AbstractCalendar;
 
 public class CalendarImpl extends AbstractCalendar<CalEvent> {
 
-	private String metaData;
+	private String metaData = "";
 
 	private List<String> supportedSortTypes = List.of("Tidspunkt", "Alfabetisk");
 	private String sortType;
