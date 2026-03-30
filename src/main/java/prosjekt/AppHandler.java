@@ -92,9 +92,9 @@ public class AppHandler implements Iterable<CalEvent> {
         String endTimeISO = DateHandler.toISO(ZonedDateTime.of(endTime, zoneOffset));
 
         CalEvent event = new CalEvent();
-        event.addProperty("SUMMARY", summary);
-        event.addProperty("DTSTART", startTimeISO);
-        event.addProperty("DTEND", endTimeISO);
+        event.setProperty("SUMMARY", summary);
+        event.setProperty("DTSTART", startTimeISO);
+        event.setProperty("DTEND", endTimeISO);
 
         this.calendar.addEvent(event);
         this.calendar.sort();

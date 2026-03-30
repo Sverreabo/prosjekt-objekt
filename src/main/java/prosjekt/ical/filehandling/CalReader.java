@@ -104,7 +104,7 @@ public class CalReader {
 
             } else if (event != null) {
                 String[] keyValue = line.split(":", 2);
-                event.addProperty(keyValue[0], keyValue[1]);
+                event.setProperty(keyValue[0], keyValue[1]);
             }
         }
 

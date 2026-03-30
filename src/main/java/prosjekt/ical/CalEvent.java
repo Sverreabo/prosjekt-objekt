@@ -15,7 +15,7 @@ public class CalEvent implements ICalEvent {
 
     private Map<String, String> properties = new HashMap<>();
 
-    public void addProperty(String key, String value) {
+    public void setProperty(String key, String value) {
         if (key == null || value == null) {
             throw new IllegalArgumentException();
         }
