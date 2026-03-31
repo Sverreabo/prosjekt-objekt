@@ -5,7 +5,7 @@ import java.util.Map;
 import prosjekt.ical.model.ICalEvent;
 
 import java.time.ZonedDateTime;
-import java.util.HashMap;
+import java.util.LinkedHashMap;
 
 public class CalEvent implements ICalEvent {
 
@@ -13,7 +13,8 @@ public class CalEvent implements ICalEvent {
     private ZonedDateTime startTime;
     private ZonedDateTime endTime;
 
-    private Map<String, String> properties = new HashMap<>();
+    // LinkedHashMap bevarer rekkefølge
+    private Map<String, String> properties = new LinkedHashMap<>();
 
     public void setProperty(String key, String value) {
         if (key == null || value == null) {
@@ -21,9 +22,9 @@ public class CalEvent implements ICalEvent {
         }
 
         if (key.equals("DTSTART")) {
-            this.startTime = DateHandler.fromISO(value);
+            this.setStartTime(value);
         } else if (key.equals("DTEND")) {
-            this.endTime = DateHandler.fromISO(value);
+            this.setEndTime(value);
         } else if (key.equals("SUMMARY")) {
             String summary = value.replace("\\n", " ").strip();
             if (summary.length() == 0) {
@@ -33,6 +34,22 @@ public class CalEvent implements ICalEvent {
         }
 
         properties.put(key, value);
+    }
+
+    private void setStartTime(String value) {
+        ZonedDateTime time = DateHandler.fromISO(value);
+        if (this.endTime != null && time.isAfter(this.endTime)) {
+            throw new IllegalStateException("Kan ikke starte etter slutt");
+        }
+        this.startTime = time;
+    }
+
+    private void setEndTime(String value) {
+        ZonedDateTime time = DateHandler.fromISO(value);
+        if (this.startTime != null && time.isBefore(this.startTime)) {
+            throw new IllegalStateException("Kan ikke slutte før start");
+        }
+        this.endTime = time;
     }
 
     @Override
@@ -59,7 +76,7 @@ public class CalEvent implements ICalEvent {
     }
 
     public Map<String, String> getProperties() {
-        return new HashMap<>(this.properties);
+        return new LinkedHashMap<>(this.properties);
     }
 
     @Override
