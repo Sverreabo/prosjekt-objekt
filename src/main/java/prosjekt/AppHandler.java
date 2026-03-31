@@ -7,6 +7,7 @@ import java.time.ZonedDateTime;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Optional;
 
 import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
@@ -100,8 +101,8 @@ public class AppHandler implements Iterable<CalEvent> {
         this.calendar.sort();
     }
 
-    public String getFilename() {
-        return this.fileHandler.getFilename();
+    public Optional<String> getFilename() {
+        return Optional.ofNullable(this.fileHandler.hasBeenUsed() ? this.fileHandler.getFilename() : null);
     }
 
     public List<String> getSupportedSortTypes() {

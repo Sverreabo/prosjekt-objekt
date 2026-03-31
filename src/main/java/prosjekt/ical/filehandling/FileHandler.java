@@ -6,6 +6,7 @@ import prosjekt.ical.CalendarImpl;
 
 public class FileHandler {
     private String filename;
+    private boolean hasBeenUsed = false;
 
     public FileHandler(String filename) {
         if (filename == null) {
@@ -20,6 +21,8 @@ public class FileHandler {
         CalendarImpl calendar = CalReader.readFile(this.filename);
         calendar.sort();
 
+        this.hasBeenUsed = true;
+
         return calendar;
     }
 
@@ -27,9 +30,15 @@ public class FileHandler {
 
         calendar.sort();
         CalWriter.writeFile(calendar, filename);
+
+        this.hasBeenUsed = true;
     }
 
     public String getFilename() {
         return this.filename;
+    }
+
+    public boolean hasBeenUsed() {
+        return this.hasBeenUsed;
     }
 }

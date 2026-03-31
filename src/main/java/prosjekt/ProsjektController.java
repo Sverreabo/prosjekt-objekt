@@ -24,6 +24,7 @@ import java.util.Optional;
 import java.util.stream.IntStream;
 
 import prosjekt.ical.CalEvent;
+import prosjekt.ical.DateHandler;
 
 public class ProsjektController extends AbstractController {
     @FXML
@@ -79,7 +80,7 @@ public class ProsjektController extends AbstractController {
         this.setSelectedEvent(null);
         detailsSaveChangesButton.setDisable(true);
 
-        this.setWindowTitle(appHandler.getFilename());
+        this.setWindowTitle(appHandler.getFilename().isPresent() ? appHandler.getFilename().get() : "ICS editor");
         this.renderCalendarListView();
     }
 
@@ -169,7 +170,7 @@ public class ProsjektController extends AbstractController {
         try {
             appHandler.save();
             FXUtility.infoBox("Fil lagret", 
-                "Fil lagret til '" + appHandler.getFilename() + "'");
+                "Fil lagret til '" + appHandler.getFilename().get() + "'");
 
         } catch (AppException e) {
             FXUtility.alertBox("Feil ved lagring", e.getMessage());
@@ -189,7 +190,7 @@ public class ProsjektController extends AbstractController {
             this.resetUI();
             
             FXUtility.infoBox("Fil lagret", 
-                "Fil lagret til '" + appHandler.getFilename() + "'");
+                "Fil lagret til '" + appHandler.getFilename().get() + "'");
 
         } catch (AppException e) {
             FXUtility.alertBox("Feil ved fillagring", e.getMessage());
