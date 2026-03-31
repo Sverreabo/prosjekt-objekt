@@ -35,4 +35,8 @@ public class DateHandler {
 
         return zonedDateTime.withZoneSameInstant(ZoneOffset.systemDefault()).format(formatter);
     }
+
+    public static String getDefaultOffsetString() {
+        return ZonedDateTime.now().getOffset().getId();
+    }
 }
