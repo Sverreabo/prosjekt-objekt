@@ -33,10 +33,14 @@ public class AppHandler implements Iterable<CalEvent> {
 		} catch (FileNotFoundException | FileParsingException e) {
             // Hvis vi ikke finner default-filen åpner vi en ny tom kalender
             System.out.println("Fant ikke default-fil. Åpner nytt vindu");
-			this.calendar = new CalendarImpl();
+            this.emptyCalendar();
 		}
 
         this.calendar.sort();
+    }
+
+    public void emptyCalendar() {
+        this.calendar = new CalendarImpl();
     }
 
     public void save() throws AppException {
@@ -122,4 +126,8 @@ public class AppHandler implements Iterable<CalEvent> {
 	public Iterator<CalEvent> iterator() {
 		return this.calendar.iterator();
 	}
+
+    public String getDescription() {
+        return "Dette er et verktøy for å redigere .ics-filer (ICalendar-filer), altså filer som inneholder kalender-data. Dette verktøyet kan lese og redigere mange slike filer, men jeg kan ikke garantere at du ikke mister noen data. Filer kan bli uleselige for andre programmer siden jeg ikke følger ICalendar-standarden til punkt og prikke. Det er også fullt mulig å korrumpere data ved å redigere felter under detaljer";
+    }
 }

@@ -32,14 +32,14 @@
                           <MenuItem mnemonicParsing="false" onAction="#handleSaveAs" text="Lagre som" />
                         </items>
                       </Menu>
-                      <Menu mnemonicParsing="false" text="Edit">
+                      <Menu mnemonicParsing="false" text="Kalender">
                         <items>
-                          <MenuItem mnemonicParsing="false" text="Delete" />
+                          <MenuItem mnemonicParsing="false" onAction="#handleNewCalendar" text="Ny tom kalender" />
                         </items>
                       </Menu>
-                      <Menu mnemonicParsing="false" text="Help">
+                      <Menu mnemonicParsing="false" text="Hjelp">
                         <items>
-                          <MenuItem mnemonicParsing="false" text="About" />
+                          <MenuItem mnemonicParsing="false" onAction="#handleAbout" text="Om" />
                         </items>
                       </Menu>
                     </menus>

@@ -80,7 +80,7 @@ public class ProsjektController extends AbstractController {
         this.setSelectedEvent(null);
         detailsSaveChangesButton.setDisable(true);
 
-        this.setWindowTitle(appHandler.getFilename().isPresent() ? appHandler.getFilename().get() : "ICS editor");
+        this.setWindowTitle(appHandler.getFilename().isPresent() ? appHandler.getFilename().get() : "ICS-editor");
         this.renderCalendarListView();
     }
 
@@ -236,6 +236,20 @@ public class ProsjektController extends AbstractController {
         } catch (AppException e) {
             FXUtility.alertBox("Feil ved filåpning", e.getMessage());
         }
+    }
+
+    @FXML
+    private void handleNewCalendar() {
+        boolean proceed = FXUtility.confirmDialog("Ny kalender", "Lage en ny tom kalender?", "Ulagrede data vil bli mistet");
+        if (!proceed) return;
+
+        appHandler.emptyCalendar();
+        this.resetUI();
+    }
+
+    @FXML
+    private void handleAbout() {
+        FXUtility.infoBox("ICS-editor", appHandler.getDescription());
     }
 
     private void renderCalendarListView() {
