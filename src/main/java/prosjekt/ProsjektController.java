@@ -102,7 +102,7 @@ public class ProsjektController extends AbstractController {
             .toList()
         ));
         
-        timeZoneChoice.setValue(ZoneOffset.ofHours(1).toString());
+        timeZoneChoice.setValue(DateHandler.getDefaultOffsetString());
         
         List<Label> labels = List.of(
             new Label("Navn:"),
