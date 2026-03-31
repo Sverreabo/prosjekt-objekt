@@ -163,31 +163,38 @@ public class ProsjektController extends AbstractController {
     @FXML
     private void handleDetailsSaveChanges() {
         ObservableList<Node> detailsChildren = detailsVBox.getChildren();
+        
+        try {
+        
+            for (Node node : detailsChildren) {
 
-        for (Node node : detailsChildren) {
+                if (!(node instanceof HBox)) continue;
 
-            if (!(node instanceof HBox)) continue;
+                HBox hbox = (HBox)node;
+                Node first = hbox.getChildren().getFirst();
+                Node last = hbox.getChildren().getLast();
+                if (!(first instanceof Label) || !(last instanceof TextField)) {
+                    throw new IllegalStateException("Fant ikke Label og TextField inni HBox slik som forventet!");
+                }
 
-            HBox hbox = (HBox)node;
-            Node first = hbox.getChildren().getFirst();
-            Node last = hbox.getChildren().getLast();
-            if (!(first instanceof Label) || !(last instanceof TextField)) {
-                throw new IllegalStateException("Fant ikke Label og TextField inni HBox slik som forventet!");
+                Label label = (Label)first;
+                TextField textField = (TextField)last;
+
+                String newValue = textField.getText();
+                String currentValue = this.selectedEvent.get(label.getText());
+
+                if (newValue.equals(currentValue)) continue;
+
+                this.selectedEvent.setProperty(label.getText(), newValue);
             }
 
-            Label label = (Label)first;
-            TextField textField = (TextField)last;
-
-            String newValue = textField.getText();
-            String currentValue = this.selectedEvent.get(label.getText());
-
-            if (newValue.equals(currentValue)) continue;
-
-            this.selectedEvent.setProperty(label.getText(), newValue);
+            this.renderCalendarListView(listView.getSelectionModel().getSelectedIndex());
+            this.detailsSaveChangesButton.setDisable(true);
+            
+        } catch (java.time.format.DateTimeParseException e) {
+            FXUtility.alertBox("Feil ved dato", "Du skrev inn en dato som ikke kunne leses");
+            this.resetUI();
         }
-
-        this.renderCalendarListView(listView.getSelectionModel().getSelectedIndex());
-        this.detailsSaveChangesButton.setDisable(true);
     }
 
     @FXML
