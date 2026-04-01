@@ -17,7 +17,7 @@ public class CalEvent implements ICalEvent {
     private Map<String, String> properties = new LinkedHashMap<>();
 
     public void setProperty(String key, String value) {
-        if (key == null || value == null) {
+        if (key == null || value == null || key.isBlank()) {
             throw new IllegalArgumentException();
         }
 
@@ -36,20 +36,33 @@ public class CalEvent implements ICalEvent {
         properties.put(key, value);
     }
 
-    private void setStartTime(String value) {
-        ZonedDateTime time = DateHandler.fromISO(value);
-        if (this.endTime != null && time.isAfter(this.endTime)) {
-            throw new IllegalStateException("Kan ikke starte etter slutt");
+    private void setStartTime(String timeString) {
+        try {
+            ZonedDateTime time = DateHandler.fromISO(timeString);
+
+            if (this.endTime != null && time.isAfter(this.endTime)) {
+                throw new SetTimeException("Starttidspunkt kan ikke være etter sluttidspunkt");
+            }
+            this.startTime = time;
+
+        } catch (java.time.format.DateTimeParseException e) {
+            throw new SetTimeException("Start-tidspunkt kunne ikke leses");
         }
-        this.startTime = time;
+        
     }
 
-    private void setEndTime(String value) {
-        ZonedDateTime time = DateHandler.fromISO(value);
-        if (this.startTime != null && time.isBefore(this.startTime)) {
-            throw new IllegalStateException("Kan ikke slutte før start");
+    private void setEndTime(String timeString) {
+        try {
+            ZonedDateTime time = DateHandler.fromISO(timeString);
+
+            if (this.startTime != null && time.isBefore(this.startTime)) {
+                throw new SetTimeException("Slutt-tidspunkt kan ikke være før starttidspunkt");
+            }
+            this.endTime = time;
+
+        } catch (java.time.format.DateTimeParseException e) {
+            throw new SetTimeException("Slutt-tidspunkt kunne ikke leses");
         }
-        this.endTime = time;
     }
 
     @Override

@@ -1,35 +1,32 @@
 package prosjekt.ical;
 
+import java.time.DateTimeException;
 import java.time.ZoneOffset;
 import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeFormatterBuilder;
+import java.time.format.DateTimeParseException;
 
 public class DateHandler {
-    private static String ISO_FORMAT = "uuuuMMdd'T'HHmmss'Z'";
-
-    public static ZonedDateTime fromISO(String isoString) {
-        if (isoString == null) throw new IllegalArgumentException();
-
-        DateTimeFormatter formatter = new DateTimeFormatterBuilder()
-                .appendPattern(ISO_FORMAT)
+    private static String ISO_FORMAT_STRING = "uuuuMMdd'T'HHmmss'Z'";
+    private static DateTimeFormatter ISO_FORMATTER = new DateTimeFormatterBuilder()
+                .appendPattern(ISO_FORMAT_STRING)
                 .toFormatter();
 
-        return ZonedDateTime.parse(isoString, formatter.withZone(java.time.ZoneOffset.UTC));
+    public static ZonedDateTime fromISO(String isoString) throws DateTimeParseException {
+        if (isoString == null) throw new IllegalArgumentException("isoString kan ikke være null");
+        
+        return ZonedDateTime.parse(isoString, ISO_FORMATTER.withZone(java.time.ZoneOffset.UTC));
     }
 
-    public static String toISO(ZonedDateTime dateTime) {
-        if (dateTime == null) throw new IllegalArgumentException();
+    public static String toISO(ZonedDateTime dateTime) throws DateTimeException {
+        if (dateTime == null) throw new IllegalArgumentException("dateTime kan ikke være null");
     
-        DateTimeFormatter formatter = new DateTimeFormatterBuilder()
-                .appendPattern(ISO_FORMAT)
-                .toFormatter();
-    
-        return dateTime.withZoneSameInstant(ZoneOffset.UTC).format(formatter);
+        return dateTime.withZoneSameInstant(ZoneOffset.UTC).format(ISO_FORMATTER);
     }
 
     public static String toLocalString(ZonedDateTime zonedDateTime) {
-        if (zonedDateTime == null) throw new IllegalArgumentException();
+        if (zonedDateTime == null) throw new IllegalArgumentException("zonedDateTime kan ikke være null");
 
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("EEE HH:mm dd/MM");
 

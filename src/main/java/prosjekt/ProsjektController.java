@@ -180,20 +180,21 @@ public class ProsjektController extends AbstractController {
                 Label label = (Label)first;
                 TextField textField = (TextField)last;
 
+                String key = label.getText();
+
                 String newValue = textField.getText();
-                String currentValue = this.selectedEvent.get(label.getText());
+                String currentValue = this.selectedEvent.get(key);
 
                 if (newValue.equals(currentValue)) continue;
 
-                this.selectedEvent.setProperty(label.getText(), newValue);
+                this.appHandler.setPropertyForEvent(this.selectedEvent, key, newValue);
             }
 
             this.renderCalendarListView(listView.getSelectionModel().getSelectedIndex());
             this.detailsSaveChangesButton.setDisable(true);
             
-        } catch (java.time.format.DateTimeParseException e) {
-            FXUtility.alertBox("Feil ved dato", "Du skrev inn en dato som ikke kunne leses");
-            this.resetUI();
+        } catch (AppException e) {
+            FXUtility.alertBox("Ugyldige data", e.getMessage());
         }
     }
 

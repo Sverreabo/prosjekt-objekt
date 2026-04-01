@@ -12,6 +12,7 @@ import java.util.Optional;
 import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
 import prosjekt.ical.DateHandler;
+import prosjekt.ical.SetTimeException;
 import prosjekt.ical.filehandling.FileHandler;
 import prosjekt.ical.filehandling.FileParsingException;
 import prosjekt.ical.filehandling.FileWritingException;
@@ -103,6 +104,18 @@ public class AppHandler implements Iterable<CalEvent> {
 
         this.calendar.addEvent(event);
         this.calendar.sort();
+    }
+
+    public void setPropertyForEvent(CalEvent event, String key, String value) throws AppException {
+        if (key.equals("SUMMARY") && value.isBlank()) {
+            throw new AppException("SUMMARY kan ikke være tomt");
+        }
+        
+        try {
+            event.setProperty(key, value);
+        } catch (SetTimeException e) {
+            throw new AppException("Du skrev inn et ugyldig tidspunkt: " + e.getMessage());
+        }
     }
 
     public Optional<String> getFilename() {
