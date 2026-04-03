@@ -8,8 +8,8 @@ import java.time.format.DateTimeFormatterBuilder;
 import java.time.format.DateTimeParseException;
 
 public class DateHandler {
-    private static String ISO_FORMAT_STRING = "uuuuMMdd'T'HHmmss'Z'";
-    private static DateTimeFormatter ISO_FORMATTER = new DateTimeFormatterBuilder()
+    private static final String ISO_FORMAT_STRING = "uuuuMMdd'T'HHmmss'Z'";
+    private static final DateTimeFormatter ISO_FORMATTER = new DateTimeFormatterBuilder()
                 .appendPattern(ISO_FORMAT_STRING)
                 .toFormatter();
 

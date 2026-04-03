@@ -162,7 +162,7 @@ public class ProsjektController extends AbstractController {
 
     @FXML
     private void handleDetailsSaveChanges() {
-        ObservableList<Node> detailsChildren = detailsVBox.getChildren();
+        List<Node> detailsChildren = detailsVBox.getChildren();
         
         try {
         
@@ -187,6 +187,7 @@ public class ProsjektController extends AbstractController {
 
                 if (newValue.equals(currentValue)) continue;
 
+                // Denne kaster AppException ved ugyldige data
                 this.appHandler.setPropertyForEvent(this.selectedEvent, key, newValue);
             }
 

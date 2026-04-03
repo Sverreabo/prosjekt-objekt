@@ -44,17 +44,24 @@ public class AppHandler implements Iterable<CalEvent> {
         this.calendar = new CalendarImpl();
     }
 
-    public void save() throws AppException {
+    private void _save() throws AppException {
         try {
             this.fileHandler.write(this.calendar);
         } catch (FileWritingException e) {
-            throw new AppException("Kunne ikke skrive til filen");
+            throw new AppException("En feil skjedde under skriving til filen");
         }
+    }
+
+    public void save() throws AppException {
+        if (!this.fileHandler.hasBeenUsed()) {
+            throw new AppException("Ingen fil valgt for lagring! Bruk 'Lagre som'");
+        }
+        this._save();
     }
 
     public void saveAs(String filename) throws AppException {
         this.fileHandler = new FileHandler(filename);
-        this.save();
+        this._save();
     }
 
     public void openFile(String filename) throws AppException {
