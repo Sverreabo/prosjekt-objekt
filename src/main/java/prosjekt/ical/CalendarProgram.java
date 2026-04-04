@@ -6,7 +6,7 @@ import prosjekt.ical.filehandling.CalReader;
 import prosjekt.ical.filehandling.CalWriter;
 import prosjekt.ical.filehandling.FileParsingException;
 import prosjekt.ical.filehandling.FileWritingException;
-import prosjekt.ical.model.ICalEvent;
+import prosjekt.ical.model.CalEventInterface;
 
 public class CalendarProgram {
     public static void main(String[] args) throws FileNotFoundException, FileParsingException, FileWritingException {
@@ -19,7 +19,7 @@ public class CalendarProgram {
 		calendar.setSortType("Tidspunkt");
 		calendar.sort();
 		
-		for (ICalEvent event : calendar) {
+		for (CalEventInterface event : calendar) {
 			System.out.println(event);
 		}
 		CalWriter.writeFile(calendar, "test.ics");

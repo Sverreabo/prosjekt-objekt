@@ -2,7 +2,7 @@ package prosjekt.ical.model;
 
 import java.time.ZonedDateTime;
 
-public interface ICalEvent extends Comparable<ICalEvent> {
+public interface CalEventInterface extends Comparable<CalEventInterface> {
     String getSummary();
     boolean isTimeNull();
     ZonedDateTime getStartTime();

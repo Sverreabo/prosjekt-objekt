@@ -7,7 +7,7 @@ import java.util.Iterator;
 import java.util.List;
 
 
-public abstract class AbstractCalendar<TEvent extends ICalEvent> implements Iterable<TEvent> {
+public abstract class AbstractCalendar<TEvent extends CalEventInterface> implements Iterable<TEvent> {
     
     private List<TEvent> events = new ArrayList<>();
 
@@ -45,7 +45,7 @@ public abstract class AbstractCalendar<TEvent extends ICalEvent> implements Iter
 		return this.events.get(n);
 	}
 
-	public void sort(Comparator<ICalEvent> comparator) {
+	public void sort(Comparator<CalEventInterface> comparator) {
 		if (comparator == null) {
 			throw new IllegalArgumentException("comparator kan ikke være null");
 		}

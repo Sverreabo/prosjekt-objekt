@@ -2,12 +2,12 @@ package prosjekt.ical;
 
 import java.util.Comparator;
 
-import prosjekt.ical.model.ICalEvent;
+import prosjekt.ical.model.CalEventInterface;
 
-public class AlphabeticalEventComparator implements Comparator<ICalEvent> {
+public class AlphabeticalEventComparator implements Comparator<CalEventInterface> {
 
     @Override
-    public int compare(ICalEvent event1, ICalEvent event2) {
+    public int compare(CalEventInterface event1, CalEventInterface event2) {
         return event1.getSummary().compareTo(event2.getSummary());
     }
     

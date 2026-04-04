@@ -1,13 +1,12 @@
 package prosjekt.ical;
 
-import java.util.Map;
-
-import prosjekt.ical.model.ICalEvent;
-
 import java.time.ZonedDateTime;
 import java.util.LinkedHashMap;
+import java.util.Map;
 
-public class CalEvent implements ICalEvent {
+import prosjekt.ical.model.CalEventInterface;
+
+public class CalEvent implements CalEventInterface {
 
     private String summary = "Unnamed Event";
     private ZonedDateTime startTime;
