@@ -17,9 +17,8 @@ public class CalEvent implements ICalEvent {
     private Map<String, String> properties = new LinkedHashMap<>();
 
     public void setProperty(String key, String value) {
-        if (key == null || value == null || key.isBlank()) {
-            throw new IllegalArgumentException();
-        }
+        if (key == null || value == null) throw new IllegalArgumentException("Argumenter kan ikke være null");
+        if (key.isBlank()) throw new IllegalArgumentException("key kan ikke være tom");
 
         if (key.equals("DTSTART")) {
             this.setStartTime(value);
@@ -46,7 +45,7 @@ public class CalEvent implements ICalEvent {
             this.startTime = time;
 
         } catch (java.time.format.DateTimeParseException e) {
-            throw new SetTimeException("Start-tidspunkt kunne ikke leses");
+            throw new SetTimeException("Starttidspunkt kunne ikke leses");
         }
         
     }
@@ -56,35 +55,36 @@ public class CalEvent implements ICalEvent {
             ZonedDateTime time = DateHandler.fromISO(timeString);
 
             if (this.startTime != null && time.isBefore(this.startTime)) {
-                throw new SetTimeException("Slutt-tidspunkt kan ikke være før starttidspunkt");
+                throw new SetTimeException("Sluttidspunkt kan ikke være før starttidspunkt");
             }
             this.endTime = time;
 
         } catch (java.time.format.DateTimeParseException e) {
-            throw new SetTimeException("Slutt-tidspunkt kunne ikke leses");
+            throw new SetTimeException("Sluttidspunkt kunne ikke leses");
         }
     }
 
     @Override
     public boolean isTimeNull() {
         // startTime og endTime defineres ikke i konstruktøren, men må settes med addProperty.
-        // Metoder som er avhengige av disse må sjekke dette
+        // Metoder som er avhengige av tidspunkt må sjekke om tiden er null
         return this.startTime == null || this.endTime == null;
     }
 
     @Override
     public ZonedDateTime getStartTime() {
-        if (isTimeNull()) throw new IllegalStateException("Tidspunkt ikke satt");
+        if (this.isTimeNull()) throw new IllegalStateException("Tidspunkt ikke satt");
         return this.startTime;
     }
 
     @Override
     public ZonedDateTime getEndTime() {
-        if (isTimeNull()) throw new IllegalStateException("Tidspunkt ikke satt");
+        if (this.isTimeNull()) throw new IllegalStateException("Tidspunkt ikke satt");
         return this.endTime;
     }
 
     public String get(String key) {
+        if (key == null) throw new IllegalArgumentException("key kan ikke være null");
         return properties.get(key);
     }
 
@@ -105,11 +105,10 @@ public class CalEvent implements ICalEvent {
 	}
 
 	@Override
-	public int compareTo(ICalEvent event) {
+	public int compareTo(CalEventInterface event) {
         if (this.isTimeNull()) throw new IllegalStateException("Event har ikke tidspunkt!");
 
 		return this.startTime.compareTo(event.getStartTime());
 	}
-    
     
 }

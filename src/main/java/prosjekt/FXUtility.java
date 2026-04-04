@@ -47,7 +47,7 @@ public class FXUtility {
     }
 
     private static FileChooser _generateFileChooser(Stage stage) {
-        if (stage == null) throw new IllegalArgumentException();
+        if (stage == null) throw new IllegalArgumentException("stage kan ikke være null");
 
         FileChooser fileChooser = new FileChooser();
         fileChooser.setInitialDirectory(new File(System.getProperty("user.home")));
@@ -59,7 +59,6 @@ public class FXUtility {
     }
 
     public static Optional<File> openFileDialog(Stage stage) {
-
         return Optional.ofNullable(_generateFileChooser(stage).showOpenDialog(stage));
     }
 

@@ -33,7 +33,6 @@ public class AppHandler implements Iterable<CalEvent> {
 			this.calendar = this.fileHandler.read();
 		} catch (FileNotFoundException | FileParsingException e) {
             // Hvis vi ikke finner default-filen åpner vi en ny tom kalender
-            System.out.println("Fant ikke default-fil. Åpner nytt vindu");
             this.emptyCalendar();
 		}
 
@@ -114,6 +113,8 @@ public class AppHandler implements Iterable<CalEvent> {
     }
 
     public void setPropertyForEvent(CalEvent event, String key, String value) throws AppException {
+        if (event == null || key == null || value == null) throw new AppException("Ingen argumenter kan være null");
+        
         if (key.equals("SUMMARY") && value.isBlank()) {
             throw new AppException("SUMMARY kan ikke være tomt");
         }

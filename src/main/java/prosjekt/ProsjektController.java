@@ -283,7 +283,6 @@ public class ProsjektController extends AbstractController {
         this.selectedEvent = event;
         
         deleteButton.setDisable(event == null);
-        
     }
 
     private void handleSelectedChanged(int index) {
@@ -337,7 +336,6 @@ public class ProsjektController extends AbstractController {
         }
 
         detailsSaveChangesButton.setDisable(false);
-
     }
 
     private void handleSortingChanged() {
