@@ -16,7 +16,7 @@ public abstract class AbstractCalendar<TEvent extends CalEventInterface> impleme
     }
 
     public void addEvent(TEvent event) {
-        if (event == null) throw new IllegalArgumentException();
+        if (event == null) throw new IllegalArgumentException("event kan ikke være null");
 
 		// Kunne sjekket om event allerede er i listen men dette blir veldig
 		//  ineffektivt for mange events
@@ -26,7 +26,6 @@ public abstract class AbstractCalendar<TEvent extends CalEventInterface> impleme
 
 	public void remove(int index) {
 		this.validateIndex(index);
-
 		this.events.remove(index);
 	}
 
@@ -57,6 +56,5 @@ public abstract class AbstractCalendar<TEvent extends CalEventInterface> impleme
 			throw new IndexOutOfBoundsException("Ugyldig indeks");
 		}
 	}
-
     
 }

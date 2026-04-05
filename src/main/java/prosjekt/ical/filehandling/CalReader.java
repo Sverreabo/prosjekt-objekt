@@ -6,18 +6,19 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Iterator;
+import java.util.List;
 
 import prosjekt.ical.CalEvent;
 import prosjekt.ical.CalendarImpl;
 
 public class CalReader {
 
-    private static ArrayList<String> _fileLines(String filename) throws FileNotFoundException, FileParsingException {
+    private static List<String> _fileLines(String filename) throws FileNotFoundException, FileParsingException {
         // Leser filen inn i en liste
         
         try (BufferedReader reader = new BufferedReader(new FileReader(filename))) {
 
-            ArrayList<String> lines = new ArrayList<>();
+            List<String> lines = new ArrayList<>();
             while (reader.ready()) {
                 String line = reader.readLine();
 
@@ -41,9 +42,9 @@ public class CalReader {
     }
 
     public static CalendarImpl readFile(String filename) throws FileNotFoundException, FileParsingException {
-        if (filename == null) throw new IllegalArgumentException();
+        if (filename == null) throw new IllegalArgumentException("filename kan ikke være null");
 
-        ArrayList<String> lines = _fileLines(filename);
+        List<String> lines = _fileLines(filename);
         Iterator<String> iterator = lines.iterator();
         
         CalendarImpl calendar = new CalendarImpl();

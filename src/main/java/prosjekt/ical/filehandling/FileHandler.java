@@ -9,7 +9,7 @@ public class FileHandler {
     private boolean hasBeenUsed = false;
 
     public FileHandler(String filename) {
-        if (filename == null) {
+        if (filename == null || filename.isBlank()) {
             throw new IllegalArgumentException("filename kan ikke være null eller tom");
         }
 

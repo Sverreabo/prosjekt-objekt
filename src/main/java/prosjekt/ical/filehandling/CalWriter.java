@@ -19,7 +19,7 @@ public class CalWriter {
     }
 
     public static void writeFile(CalendarImpl calendar, String filename) throws FileWritingException {
-        if (calendar == null || filename == null) throw new IllegalArgumentException();
+        if (calendar == null || filename == null) throw new IllegalArgumentException("Argumenter kan ikke være null");
 
         StringBuilder fileContent = new StringBuilder();
         fileContent.append("BEGIN:VCALENDAR\n");

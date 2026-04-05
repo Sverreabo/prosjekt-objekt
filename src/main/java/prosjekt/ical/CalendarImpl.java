@@ -53,5 +53,4 @@ public class CalendarImpl extends AbstractCalendar<CalEvent> {
 		this.sortType = sortType;
 	}
 
-
 }
