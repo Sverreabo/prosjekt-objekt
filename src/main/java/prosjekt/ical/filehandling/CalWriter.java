@@ -25,6 +25,11 @@ public class CalWriter {
         fileContent.append("BEGIN:VCALENDAR\n");
         fileContent.append(calendar.getMetaData());
 
+        // Sørg for newline etter metadata
+        if (fileContent.charAt(fileContent.length() - 1) != '\n') {
+            fileContent.append("\n");
+        }
+
         for (CalEvent event : calendar) {
             fileContent.append("BEGIN:VEVENT\n");
             
