@@ -21,7 +21,7 @@ public class CalendarImpl extends AbstractCalendar<CalEvent> {
 
 	public void setMetaData(String metaData) {
 		if (metaData == null) throw new IllegalArgumentException("metaData kan ikke være null");
-
+		if (metaData.charAt(metaData.length() - 1) != '\n') throw new IllegalArgumentException("metaData må slutte på newline");
 		this.metaData = metaData;
 	}
 
