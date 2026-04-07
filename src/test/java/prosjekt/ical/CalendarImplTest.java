@@ -1,5 +1,6 @@
 package prosjekt.ical;
 
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -41,6 +42,10 @@ public class CalendarImplTest {
         assertThrows(IllegalArgumentException.class, () -> {
             calendar.setMetaData("TEST:DATA");
         }, "Metadata må slutte på newline");
+
+        assertDoesNotThrow(() -> {
+            calendar.setMetaData("");
+        }, "Metadata kan være tom streng");
 
         calendar.setMetaData("TEST:DATA\n");
 
