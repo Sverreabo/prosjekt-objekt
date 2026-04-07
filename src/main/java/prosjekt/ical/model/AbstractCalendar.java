@@ -44,6 +44,10 @@ public abstract class AbstractCalendar<TEvent extends CalEventInterface> impleme
 		return this.events.get(n);
 	}
 
+	public int size() {
+		return this.events.size();
+	}
+
 	public void sort(Comparator<CalEventInterface> comparator) {
 		if (comparator == null) {
 			throw new IllegalArgumentException("comparator kan ikke være null");
