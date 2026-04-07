@@ -3,6 +3,7 @@ package prosjekt.ical.model;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 
@@ -11,6 +12,9 @@ public abstract class AbstractCalendar<TEvent extends CalEventInterface> impleme
     
     private List<TEvent> events = new ArrayList<>();
 
+	// Bruker et Set for å effektivt sjekke etter duplikat
+	private HashSet<TEvent> events_set = new HashSet<>();
+
     public AbstractCalendar() {
 
     }
@@ -18,14 +22,15 @@ public abstract class AbstractCalendar<TEvent extends CalEventInterface> impleme
     public void addEvent(TEvent event) {
         if (event == null) throw new IllegalArgumentException("event kan ikke være null");
 
-		// Kunne sjekket om event allerede er i listen men dette blir veldig
-		//  ineffektivt for mange events
+		if (this.events_set.contains(event)) throw new IllegalStateException("Kan ikke legge til duplikat-event");
 
         this.events.add(event);
+		this.events_set.add(event);
     }
 
 	public void remove(int index) {
 		this.validateIndex(index);
+		this.events_set.remove(this.events.get(index));
 		this.events.remove(index);
 	}
 

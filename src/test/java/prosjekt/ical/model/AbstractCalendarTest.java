@@ -24,6 +24,8 @@ public class AbstractCalendarTest {
     @Test
     @DisplayName("Test constructor")
     void constructor() {
+
+        assertEquals(calendar.size(), 0, "Kalender skal starte tom");
     
         assertThrows(IndexOutOfBoundsException.class, () -> {
             calendar.get(0);
@@ -38,6 +40,10 @@ public class AbstractCalendarTest {
         calendar.addEvent(event);
         event.setProperty("SUMMARY", "testvalue");
         assertEquals("testvalue", calendar.get(0).getSummary(), "Nytt event skal være første i kalenderen og skal ikke være en kopi");
+
+        assertThrows(IllegalStateException.class, () -> {
+            calendar.addEvent(event);
+        }, "Skal ikke tillate duplikat-events");
 
         calendar.addEvent(CalEvent.ofSummary("othervalue"));
         calendar.addEvent(CalEvent.ofSummary("thirdvalue"));
@@ -58,13 +64,17 @@ public class AbstractCalendarTest {
 
         assertThrows(IndexOutOfBoundsException.class, () -> {
             calendar.remove(-1);
-        });
+        }, "Indeks kan ikke være negativt");
+
+        assertThrows(IndexOutOfBoundsException.class, () -> {
+            calendar.remove(1);
+        }, "Indeks 1 eksisterer ikke med kun ett event");
 
         calendar.remove(0);
 
         assertThrows(IndexOutOfBoundsException.class, () -> {
             calendar.remove(0);
-        });
+        }, "Kan ikke fjerne indeks 0 når kalenderen er tom");
     }
 
     @Test
@@ -102,7 +112,7 @@ public class AbstractCalendarTest {
 
         assertThrows(IllegalArgumentException.class, () -> {
             calendar.sort(null);
-        });
+        }, "comparator kan ikke være null");
         
         CalEvent event1 = CalEvent.ofSummary("event1");
         CalEvent event2 = CalEvent.ofSummary("event2");
