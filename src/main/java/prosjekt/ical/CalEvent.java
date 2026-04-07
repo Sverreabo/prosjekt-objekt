@@ -109,5 +109,14 @@ public class CalEvent implements CalEventInterface {
 
 		return this.startTime.compareTo(event.getStartTime());
 	}
+
+    public static CalEvent ofSummary(String summary) {
+        if (summary == null) throw new IllegalArgumentException("summary kan ikke være null");
+
+        CalEvent event = new CalEvent();
+        event.setProperty("SUMMARY", summary);
+
+        return event;
+    }
     
 }
