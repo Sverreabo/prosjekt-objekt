@@ -27,6 +27,7 @@ public class FileHandler {
     }
 
     public void write(CalendarImpl calendar) throws FileWritingException {
+        if (calendar == null) throw new IllegalArgumentException("calendar kan ikke være null");
 
         calendar.sort();
         CalWriter.writeFile(calendar, filename);
