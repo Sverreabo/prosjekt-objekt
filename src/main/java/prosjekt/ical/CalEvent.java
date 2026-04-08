@@ -84,6 +84,8 @@ public class CalEvent implements CalEventInterface {
 
     public String get(String key) {
         if (key == null) throw new IllegalArgumentException("key kan ikke være null");
+        if (!properties.containsKey(key)) throw new IllegalStateException("Denne property-en er ikke satt");
+
         return properties.get(key);
     }
 
