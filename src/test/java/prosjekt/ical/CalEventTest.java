@@ -92,7 +92,12 @@ public class CalEventTest {
         event.setProperty("ABC", "DEF");
         event.setProperty("GHI", "JKL");
 
-        assertEquals(2, event.getProperties().size(), "getProperties() returnerte feil antall properties");
+        // Fyller ut for å redusere sjansen for riktig rekkefølge med flaks
+        event.setProperty("Mer", "klk");
+        event.setProperty("Mer2", "asd");
+        event.setProperty("Mer3", "wqa");
+
+        assertEquals(5, event.getProperties().size(), "getProperties() returnerte feil antall properties");
         
         // Sjekker korrekt rekkefølge:
 
