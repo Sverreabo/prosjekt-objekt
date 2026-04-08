@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="background" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="prosjekt.ProsjektController">
+   <children>
+      <HBox prefHeight="400.0" prefWidth="700.0">
+         <children>
+            <VBox prefHeight="400.0" prefWidth="400.0">
+               <children>
+                  <MenuBar>
+                    <menus>
+                      <Menu mnemonicParsing="false" text="Fil">
+                        <items>
+                              <MenuItem mnemonicParsing="false" onAction="#handleSave" text="Lagre" />
+                              <MenuItem mnemonicParsing="false" onAction="#handleOpenFile" text="Åpne fil" />
+                          <MenuItem mnemonicParsing="false" onAction="#handleSaveAs" text="Lagre som" />
+                        </items>
+                      </Menu>
+                      <Menu mnemonicParsing="false" text="Kalender">
+                        <items>
+                          <MenuItem mnemonicParsing="false" onAction="#handleNewCalendar" text="Ny tom kalender" />
+                        </items>
+                      </Menu>
+                      <Menu mnemonicParsing="false" text="Hjelp">
+                        <items>
+                          <MenuItem mnemonicParsing="false" onAction="#handleAbout" text="Om" />
+                        </items>
+                      </Menu>
+                    </menus>
+                  </MenuBar>
+                  <ListView fx:id="listView" prefWidth="400.0" style="-fx-font-family: 'Courier New';" />
+               </children>
+            </VBox>
+            <AnchorPane prefHeight="200.0" prefWidth="300.0">
+               <children>
+                  <TabPane prefHeight="400.0" prefWidth="300.0" tabClosingPolicy="UNAVAILABLE">
+                    <tabs>
+                      <Tab text="Generelt">
+                        <content>
+                          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="371.0" prefWidth="300.0">
+                                 <children>
+                                    <ScrollPane prefHeight="329.0" prefWidth="300.0">
+                                       <content>
+                                          <AnchorPane minHeight="0.0" minWidth="0.0" prefWidth="290.0">
+                                             <children>
+                                                <VBox fx:id="detailsVBox1" prefWidth="290.0" style="-fx-padding: 5px;" AnchorPane.bottomAnchor="39.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                                   <children>
+                                                      <HBox>
+                                                         <children>
+                                                            <Label text="Sortering:">
+                                                               <padding>
+                                                                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                                               </padding>
+                                                            </Label>
+                                                            <Region HBox.hgrow="SOMETIMES" />
+                                                            <ChoiceBox fx:id="SortingChoiceBox" prefWidth="150.0" />
+                                                         </children>
+                                                      </HBox>
+                                                   </children></VBox>
+                                             </children>
+                                          </AnchorPane>
+                                       </content>
+                                    </ScrollPane>
+                                    <HBox layoutY="326.0" prefHeight="40.0" prefWidth="300.0" spacing="20" style="-fx-padding: 10px;">
+                                       <Button fx:id="deleteButton" disable="true" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleDelete" text="Slett" HBox.hgrow="ALWAYS" />
+                                       <Button fx:id="newEventButton" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleNewEvent" text="Ny hendelse" HBox.hgrow="ALWAYS" />
+                                    </HBox>
+                                 </children></AnchorPane>
+                        </content>
+                      </Tab>
+                      <Tab text="Detaljer">
+                        <content>
+                          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="371.0" prefWidth="300.0">
+                                 <children>
+                                    <ScrollPane prefHeight="329.0" prefWidth="300.0">
+                                      <content>
+                                        <AnchorPane minHeight="0.0" minWidth="0.0" prefWidth="290.0">
+                                             <children>
+                                                <VBox fx:id="detailsVBox" prefWidth="290.0" style="-fx-padding: 5px;" AnchorPane.bottomAnchor="39.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+                                             </children>
+                                          </AnchorPane>
+                                      </content>
+                                    </ScrollPane>
+                                    <ButtonBar layoutY="324.0" prefHeight="40.0" prefWidth="300.0" style="-fx-padding: 10px;">
+                                      <buttons>
+                                          <Label prefHeight="17.0" prefWidth="153.0" text="Hvis du vet hva du gjør" />
+                                        <Button fx:id="detailsSaveChangesButton" disable="true" mnemonicParsing="false" onAction="#handleDetailsSaveChanges" text="Lagre endringer" />
+                                      </buttons>
+                                    </ButtonBar>
+                                 </children>
+                           </AnchorPane>
+                        </content>
+                      </Tab>
+                    </tabs>
+                  </TabPane>
+               </children>
+            </AnchorPane>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>
