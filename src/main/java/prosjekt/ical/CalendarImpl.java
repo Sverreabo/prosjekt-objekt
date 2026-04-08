@@ -29,6 +29,7 @@ public class CalendarImpl extends AbstractCalendar<CalEvent> {
 		return this.metaData;
 	}
 
+	@Override
 	public void sort() {
 		if (this.sortType.equals("Alfabetisk")) {
 			this.sort(new AlphabeticalEventComparator());

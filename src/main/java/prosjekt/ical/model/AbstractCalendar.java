@@ -60,6 +60,8 @@ public abstract class AbstractCalendar<TEvent extends CalEventInterface> impleme
 		Collections.sort(events, comparator);
 	}
 
+	public abstract void sort(); // Må definere en standard-sortering
+
 	private void validateIndex(int n) {
 		if (n < 0 || n >= this.events.size()) {
 			throw new IndexOutOfBoundsException("Ugyldig indeks");

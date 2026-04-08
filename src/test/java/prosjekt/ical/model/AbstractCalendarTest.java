@@ -11,6 +11,12 @@ import prosjekt.ical.CalEvent;
 
 class TestImplCalendar extends AbstractCalendar<CalEvent> {
 
+    @Override
+    public void sort() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'sort'");
+    }
+
 }
 
 public class AbstractCalendarTest {
