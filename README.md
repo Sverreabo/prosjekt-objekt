@@ -1,3 +1,3 @@
 # Mitt prosjekt: Icalendar-leser
 
-Se dokumentasjon i egen fil
+Jeg har laget et verktøy for å lese og redigere kalender-filer med filendelse .ics. Dette er ICalendar-formatet og er et mye brukt filformat for å representere en kalender med hendelser. Målet for prosjektet er at man skal kunne laste inn en vilkårlig slik fil og ha mulighet til å redigere, legge til og slette hendelser. Konkret kan man sortere hendelsene alfabetisk eller etter tidspunkt, velge en eller flere hendelser og slette dem, og man kan lage en ny hendelse der man får velge start- og sluttidspunkt osv. Under «detaljer» kan man redigere en hendelse sine felter direkte. Oppe til venstre under «fil» kan man laste inn og lagre filer. Filer som er redigert med verktøyet mitt kan som regel så leses inn i f.eks Outlook. Filer i .ics-formatet er i plaintext, og jeg har skrevet koden for å laste inn og skrive til fil selv. Her har jeg tatt noen snarveier og følger ikke strengt tatt ICalendar-standarden. 
